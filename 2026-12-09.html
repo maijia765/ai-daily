@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 早报 2026-12-09：谷歌发布 Nano Banana 3，图片变图层、可逐层编辑</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif; line-height: 1.75; background: #fafafa; color: #1a1a1a; }
+@media (prefers-color-scheme: dark) { body { background: #121212; color: #e8e8e8; } }
+.wrap { max-width: 780px; margin: 0 auto; padding: 24px 20px 64px; }
+.topbar { max-width: 780px; margin: 0 auto; padding: 16px 20px 0; }
+.topbar a { color: #888; text-decoration: none; font-size: 14px; }
+.topbar a:hover { text-decoration: underline; }
+h1 { font-size: 26px; line-height: 1.4; margin: 12px 0 4px; }
+h2 { font-size: 20px; margin: 36px 0 12px; padding-bottom: 8px; border-bottom: 2px solid #e0e0e0; }
+@media (prefers-color-scheme: dark) { h2 { border-bottom-color: #333; } }
+.meta { color: #888; font-size: 14px; margin-bottom: 8px; }
+blockquote { margin: 20px 0 8px; padding: 12px 16px; border-left: 4px solid #2563eb; background: #eef4ff; border-radius: 0 8px 8px 0; }
+@media (prefers-color-scheme: dark) { blockquote { background: #1a2333; } }
+blockquote p { margin: 0; font-weight: 600; }
+p { margin: 10px 0; }
+ul, ol { padding-left: 24px; }
+li { margin: 6px 0; }
+a { color: #2563eb; }
+figure { margin: 16px 0; }
+figure img { width: 100%; max-height: 420px; object-fit: cover; border-radius: 10px; display: block; background: #e8e8e8; }
+figcaption { font-size: 12px; color: #999; text-align: center; margin-top: 6px; }
+hr { border: none; border-top: 1px solid #e0e0e0; margin: 32px 0; }
+@media (prefers-color-scheme: dark) { hr { border-top-color: #333; } }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #e0e0e0; color: #999; font-size: 13px; }
+@media (prefers-color-scheme: dark) { footer { border-top-color: #333; } }
+.day-list { list-style: none; padding: 0; }
+.day-list li { margin: 0; padding: 16px 4px; border-bottom: 1px solid #e8e8e8; }
+@media (prefers-color-scheme: dark) { .day-list li { border-bottom-color: #2a2a2a; } }
+.day-list a { text-decoration: none; color: inherit; display: block; }
+.day-list a:hover .day-title { color: #2563eb; }
+.day-date { font-size: 13px; color: #999; }
+.day-title { font-size: 17px; font-weight: 600; margin-top: 2px; }
+.hero { margin: 24px 0 8px; }
+.hero p { color: #666; }
+@media (prefers-color-scheme: dark) { .hero p { color: #aaa; } }
+</style>
+</head>
+<body>
+<div class="topbar"><a href="index.html">← 全部早报</a></div>
+<div class="wrap">
+<h1>AI 早报 2026-12-09：谷歌发布 Nano Banana 3，图片变图层、可逐层编辑</h1>
+<p>今日概览 · 8 条</p>
+<h2>3 分钟速览</h2>
+<ol>
+<li><strong>谷歌发布 Nano Banana 3</strong>：新一代图像模型能把图片拆成图层逐个编辑，支持透明背景、按色值改色、SVG 导出可编辑文字。</li>
+<li><strong>微软总裁呼吁国会立法</strong>：Brad Smith 提出五点 AI 安全方案，要求以法律限制最危险的 AI 能力，2027 年上半年通过立法。</li>
+<li><strong>《纽约时报》：AI 发现的密码弱点是椭圆曲线</strong>：Anthropic 10 月先发现、OpenAI 11 月复现，严重程度未定，有消息称无需量子计算机即可攻击。</li>
+<li><strong>OpenAI 发布 GPT-6.1 Terra</strong>：中端模型主打电脑操作与视觉推理，API 价格比上一代腰斩；Anthropic 同日被曝内测 Claude 自动选型。</li>
+<li><strong>阿里巴巴发布 HappyWan 视频模型</strong>：单次可生成 45 秒连贯视频，支持最多 70 个多模态参考输入。</li>
+</ol>
+<h2>要闻</h2>
+<blockquote>
+<p><strong>谷歌发布 Nano Banana 3：图片变图层，可逐层编辑</strong></p>
+</blockquote>
+<figure><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>谷歌 12 月 8 日发布新一代图像模型 Nano Banana 3，主打&quot;可控&quot;而非&quot;更像真图&quot;。模型能识别画面中的单个物体并把它从背景中分离出来，点一下、画一笔或一句话就能只改这一个元素，其余部分保持不动；也可以把一张平铺图片拆成背景、物体、文字等多个图层，模型会自动补全被遮挡的部分。新增能力包括按十六进制色值精确改色、按字体名重设文字样式、原生透明背景，以及在 API 与 Flow 中导出 SVG——文字保持可编辑状态，阴影等场景效果会随物体移动动态调整。原生输出 1K 与 2K，可放大到 4K 与 8K。发布当天起在 Gemini 应用、Google 搜索、Antigravity 与 Gemini Notebook 全球上线，Google Pics、Docs 与 Slides 面向 Pro 与 Ultra 订阅用户开放。谷歌称自 2025 年 8 月首版以来，用户已用 Nano Banana 系列生成超 500 亿张图片。</p>
+<p><strong>为什么重要：</strong> 这是图像生成第一次把产出从&quot;一张扁平图片&quot;变成&quot;一份可编辑的文档&quot;：图层加 SVG 意味着生成结果能直接进设计工具、进代码流程，Agent 也可以按图层逐项改属性，而不必反复重生成整图。真正的考验在落地：分层导出与多轮一致性在真实设计文件里能保持几成，定价又是否按图层计费，谷歌尚未说清。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</li>
+<li>https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/</li>
+</ul>
+<blockquote>
+<p><strong>微软总裁呼吁国会立法：给最危险的 AI 能力划法律红线</strong></p>
+</blockquote>
+<figure><img src="https://cdn.nextgov.com/media/img/cd/2026/12/08/120826SmithNG/open-graph.jpg" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>微软总裁 Brad Smith 12 月 8 日在华盛顿发布白皮书《AI Safety Can&#x27;t Wait》，呼吁国会在 2027 年上半年通过全面的两党 AI 安全立法，称 AI&quot;正在超出我们的控制&quot;。五点方案包括：以法律限制最危险 AI 能力的开发与使用；对最先进的前沿模型实行政府安全评估与监管，政府应有权叫停或推迟被认定过于危险的模型发布；要求云服务商&quot;了解客户&quot;，防止他人借云端算力滥用模型；提升社会对 AI 事故的承受与响应能力；加强国际合作。点名要禁的能力包括：用 AI 破解加密、让前沿模型在无实质人类监督下自主自我改进，以及模型之间用人类无法理解的&quot;神经语言&quot;（neuralese）交流。Smith 当天还带队上国会山与议员讨论具体立法文本。这是迄今为止一家大型科技公司发出的最急切的监管呼吁，背景正是上周的 AI 密码学发现与 NSA 的警告。</p>
+<p><strong>为什么重要：</strong> 一周前 Anthropic 与 OpenAI 还在呼吁&quot;给 AI 发展设限&quot;，微软现在把话说到了立法层面：不是自愿承诺，而是&quot;政府有权叫停发布&quot;。这是科技巨头第一次公开要求把最危险的能力&quot;写进法律&quot;，且把监管对象从模型厂商扩到云服务商。分量要看国会接不接——Smith 要的是 2027 年上半年通过，这比任何一家公司的内部安全承诺都更难兑现，也更容易被验证。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.nextgov.com/artificial-intelligence/2026/12/microsoft-president-calls-ai-regulation-we-should-not-wait/417634/</li>
+<li>https://www.usatoday.com/story/money/2026/12/08/microsoft-brad-smith-ai-agents-warning/93150650007/</li>
+</ul>
+<blockquote>
+<p><strong>《纽约时报》：AI 发现的密码弱点是椭圆曲线，严重程度未定</strong></p>
+</blockquote>
+<figure><img src="https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/12/code-cryptography-decrypt-style-gID_7.jpg" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>据《纽约时报》12 月 7 日报道，Anthropic 与 OpenAI 的模型发现的密码学弱点指向椭圆曲线密码学（ECC）——支撑比特币签名与大量互联网加密的数学基础。消息来自知情人士：Anthropic 于 10 月率先发现，OpenAI 在 11 月基本复现了同一结果。报道称部分消息源认为这一攻击是&quot;实际可行的&quot;，不需要量子计算机；但也有消息源称它似乎只影响&quot;较弱版本&quot;的椭圆曲线标准；《纽约时报》明确表示无法确定严重程度。两家实验室未向《纽约时报》确认具体细节，只指向 12 月 5 日的联合声明——声明称发现的是互联网密码学底层数学中的弱点，不构成迫在眉睫的威胁。报道还称，NSA 已要求两家实验室把后续密码学研究限制在与该机构密切协调的小团队内。此前一周的公开动作已在推进：Chrome 将从 2027 年 3 月 15 日起不再信任使用 P-256 的证书颁发机构密钥，OpenSSH 正把默认签名从 Ed25519 转向 P-384。</p>
+<p><strong>为什么重要：</strong> 这是密码学风波一周来第一次有具体指向：从&quot;底层数学有弱点&quot;收窄到&quot;椭圆曲线&quot;，且排除了 RSA-2048 被攻破的可能。但关键信息仍缺：哪条曲线、攻击成本多高，官方至今一个字没说。在方法公开之前，Chrome 与 OpenSSH 的迁移动作是&quot;预防性&quot;的，真正的风险评估还要等 NSA 与实验室的下一步表态。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185</li>
+<li>https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report</li>
+</ul>
+<blockquote>
+<p><strong>阿里巴巴发布 HappyWan：单次生成 45 秒视频，可塞 70 个参考素材</strong></p>
+</blockquote>
+<figure><img src="https://happywana.io/media/giant-cat-film-poster-preview.webp" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>阿里巴巴 12 月 7 日至 8 日发布新一代视频生成模型 HappyWan，由 ATH 多模态生成实验室在 Wan 与 HappyHorse 架构整合升级的基础上打造。最显眼的指标是单次生成时长：一次可输出最长 45 秒的连贯视频，带原生对白、音乐与音效，号称把行业此前约 30 秒的单次上限提高了约一半；多镜头序列中能保持角色、服装与场景的一致性。参考输入上限同样大幅拉高：一次生成最多可接受 70 个参考素材，包括 50 张图片、10 段视频与 10 段音频；支持按时间戳精确编辑片段。模型已在官网、通义千问平台、Qwen App 等渠道上线，标准版 API 按秒计价：480P 每秒 0.3 元、720P 每秒 0.6 元、1080P 每秒 1.2 元，45 秒 1080P 约 54 元。阿里巴巴也承认，跨镜头切换时的空间一致性与角色位置仍有提升空间。</p>
+<p><strong>为什么重要：</strong> 视频生成的竞争正在从&quot;画质&quot;转向&quot;时长与可控性&quot;：45 秒单次成片加 70 个参考输入，意味着创作者可以少剪几次、多控几处，叙事类短片第一次有了接近可用的单模型工作流。但 45 秒与 70 参考都是厂商自报的规格，独立盲测称其领先 Seedance 2.5 的说法同样未经第三方复核——真正决定它位置的，是上线后创作者实测的翻车率。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/</li>
+<li>https://www.prnewswire.com/news-releases/fal-launches-alibabas-happywan-ai-video-model-302959545.html</li>
+</ul>
+<h2>开发生态</h2>
+<blockquote>
+<p><strong>OpenAI 发布 GPT-6.1 Terra：中端模型主打电脑操作，API 价格腰斩</strong></p>
+</blockquote>
+<figure><img src="https://featureddaily.com/news/openai-launches-gpt-6-1-terra-a-faster-cheaper-medium-sized-model/og.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>OpenAI 12 月 7 日发布 GPT-6.1 Terra，补上 GPT-6 系列发布时留空的中端位置。模型主打细致的视觉推理与精确的电脑操作（computer use），辅以更清晰自然的写作，定位是日常办公与 Agent 任务。API 定价为每百万输入 token 1 美元、缓存输入 0.05 美元、每百万输出 token 5 美元，OpenAI 称比上一代 GPT-5.6 Terra 与 GPT-6.1 Sol 便宜 50%；上下文约 100 万 token，最大输出 12.8 万 token。OpenAI 自报的基准显示，Terra 在低推理强度下的事实错误率从 53.6% 降至 16.7%，在 Agents&#x27; Last Exam 上比上一代高 15 个百分点，同时任务完成速度比 Astra 与 Sol 快 3 倍以上——均为厂商自测，尚无独立验证。模型已在 ChatGPT Work 与 Codex 向 Plus、Pro、Enterprise 与 Edu 用户开放，API 模型名为 gpt-6.1-terra。同日另有消息称，Anthropic 正在企业版内测&quot;Auto&quot;自动选型功能：新对话只读首条消息，自动在 Opus 5.5、Sonnet 5.5 与 Haiku 5.5 之间路由，不额外收费，管理员开启后用户仍可中途换模型——该消息未经 Anthropic 官方确认。</p>
+<p><strong>为什么重要：</strong> 两件事指向同一个方向：中端模型正在变成 Agent 的默认工马——Terra 用一半的价格做电脑操作，Auto 路由则让用户连选模型这一步都省了。OpenAI 的策略很直白：不拼旗舰参数，拼&quot;每美元能干多少活&quot;。但 Terra 的基准数字全是自报，Agent 任务的真实性价比要等独立评测与开发者实测。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://featureddaily.com/news/openai-launches-gpt-6-1-terra-a-faster-cheaper-medium-sized-model</li>
+<li>https://www.skimwire.com/openai-gpt-6-1-terra-computer-use-model/</li>
+<li>https://www.eneralabs.com/blog/openai-gpt61-terra-anthropic-auto-router-enterprise-december-2026/</li>
+</ul>
+<blockquote>
+<p><strong>OpenAI、英伟达、微软与 Notion 联名：让 Agent 的上下文能跨平台带走</strong></p>
+</blockquote>
+<figure><img src="https://www.pymnts.com/wp-content/uploads/2026/12/Notion-xxx1.jpeg" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>OpenAI、英伟达、微软与 Notion 12 月 7 日发表联合公开信，发起&quot;Interoperable Context&quot;（可互操作的上下文）工作组，承诺推动 Agent 上下文的跨平台流通。核心主张是：用户在某个 Agent 里积累的知识库、插件、技能、指令与生成文档，应当能在换用另一个 Agent 时一并带走，而不必从头重建。倡议明确建立在已有标准之上：MCP、AGENTS.md、Agent Skills 与 Agent Plugins，四家公司承诺&quot;有标准就采用并扩展，没有就共同制定&quot;，并邀请全行业加入。但公开信也划了边界：对话历史、记忆、个性化调校与厂商的模型内部信息&quot;不必互通&quot;，可以留在各自平台内。目前这只是一封公开信与一个工作组，没有新技术规范，也没有时间表。</p>
+<p><strong>为什么重要：</strong> 这是 Agent 生态第一次有头部厂商联名谈&quot;可携带性&quot;：上下文正在变成用户的资产，而不是平台的护城河。值得认真读的是它的边界——最个人化、最有价值的记忆与对话历史恰恰不在互通之列。倡议的诚意要看后续：会不会有真正的规范与落地时间表，还是停留在&quot;我们都同意方向对&quot;的层面。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.pymnts.com/news/artificial-intelligence/2026/tech-giants-team-up-to-make-ai-data-portable/</li>
+<li>https://www.neowin.net/news/openai-microsoft-and-nvidia-want-to-make-it-easier-for-users-to-switch-between-ai-agents/</li>
+</ul>
+<h2>技术与洞察</h2>
+<blockquote>
+<p><strong>World Labs 发布 Atlas 技术报告：世界模型细节公开，权重拟 2027 年初开源</strong></p>
+</blockquote>
+<figure><img src="https://worldlabs.ai/opengraph-image.png?4b39e0cc40ca8b21" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>李飞飞创立的 World Labs 12 月 8 日发布其世界模型 Atlas 的技术报告，并计划 2027 年初开源模型权重。Atlas 是 9 月 1 日发布的全模态世界模型，11 月 12 日向所有用户开放；此次报告补上了发布时缺失的技术细节：单一模型原生处理文本、图像、视频与 3D 数据，架构为多模态自回归扩散 Transformer，可接受显式相机位姿输入来控制虚拟镜头；仅凭 1 至 6 张参考图可生成最长 1 分钟的 1440p 视频，仅凭 2 至 3 张照片可重建 3D 环境。报告同时披露了配套工具 Viewfinder、Chisel 等的用法。World Labs 已于 11 月被 AMD 以约 82 亿美元全股票收购，李飞飞现任 AMD 首席科学家。</p>
+<p><strong>为什么重要：</strong> Atlas 发布三个月后才补技术报告、再三个月才开源权重，这个节奏本身就有信息量：世界模型正在从演示走向可复现的研究对象，而开源权重会让它第一次接受外部检验。但要提醒：报告中的性能数字是厂商自报，基准是否受污染曾受质疑，独立复现尚未出现——在权重真正放出来之前，Atlas 的能力仍以官方说法为准。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://cryptobriefing.com/world-labs-atlas-technical-report-open-source/</li>
+<li>https://www.worldlabs.ai/blog/atlas-technical-report</li>
+</ul>
+<blockquote>
+<p><strong>蚂蚁 Ling-3.2-flash 开源：5600 亿参数多模态模型，MIT 协议</strong></p>
+</blockquote>
+<figure><img src="https://i10x.ai/news/wp-content/uploads/2026/12/ling-3-2-flash-open-weights-title.webp" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>蚂蚁集团 inclusionAI 实验室 12 月 7 日在 Hugging Face 与 ModelScope 开源 Ling-3.2-flash 权重，采用 MIT 协议——这是目前开源协议中最宽松的一档，无用户数量与用途限制。该模型 11 月 5 日已上线 API，此次开源的是同一模型：原生多模态混合专家架构，总参数 5600 亿、每 token 激活 250 亿，支持文本、图像、视频输入，上下文 100 万 token；72 层中有 63 层用线性注意力（Kimi Delta Attention）、9 层用多头潜在注意力，另带 MTP 推测解码权重。权重文件 54 个分片、共约 575GB（FP8），首日即获 vLLM 与 SGLang 推理框架支持；官方推荐 8 张 H200 或 4 张 Blackwell B300 级节点运行。模型卡自报成绩包括 DeepSWE 72.1%、OmniDocBench 1.5 得分 92.1，Artificial Analysis 智能指数 33 分。值得注意的一个小瑕疵：仓库元数据声明 MIT，但截至 12 月 7 日尚未附带 LICENSE 文件文本。</p>
+<p><strong>为什么重要：</strong> 5600 亿参数、原生多模态、MIT 协议——三项叠加让这次开源在开放权重阵营里分量很重：企业可以拿去商用、微调乃至转售，几乎不受限制。但&quot;开源&quot;不等于&quot;能跑&quot;：575GB 权重加 8 卡 H200 的门槛，意味着它首先是云厂商与大型机构的资产，个人开发者更多是围观。基准数字同样是厂商自报，独立评测尚未跟上。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://huggingface.co/inclusionAI/Ling-3.2-flash</li>
+<li>https://i10x.ai/news/ling-3-2-flash-open-weights-mit-hardware-price</li>
+</ul>
+<hr>
+<p>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。</p>
+<footer>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。<br>由 Muse 每日自动生成 · <a href="index.html">归档首页</a></footer>
+</div>
+</body>
+</html>
