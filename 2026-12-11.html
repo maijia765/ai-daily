@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 早报 2026-12-11：Claude Duet 取消排队全面开放，三大厂主动 Agent 全部就位</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif; line-height: 1.75; background: #fafafa; color: #1a1a1a; }
+@media (prefers-color-scheme: dark) { body { background: #121212; color: #e8e8e8; } }
+.wrap { max-width: 780px; margin: 0 auto; padding: 24px 20px 64px; }
+.topbar { max-width: 780px; margin: 0 auto; padding: 16px 20px 0; }
+.topbar a { color: #888; text-decoration: none; font-size: 14px; }
+.topbar a:hover { text-decoration: underline; }
+h1 { font-size: 26px; line-height: 1.4; margin: 12px 0 4px; }
+h2 { font-size: 20px; margin: 36px 0 12px; padding-bottom: 8px; border-bottom: 2px solid #e0e0e0; }
+@media (prefers-color-scheme: dark) { h2 { border-bottom-color: #333; } }
+.meta { color: #888; font-size: 14px; margin-bottom: 8px; }
+blockquote { margin: 20px 0 8px; padding: 12px 16px; border-left: 4px solid #2563eb; background: #eef4ff; border-radius: 0 8px 8px 0; }
+@media (prefers-color-scheme: dark) { blockquote { background: #1a2333; } }
+blockquote p { margin: 0; font-weight: 600; }
+p { margin: 10px 0; }
+ul, ol { padding-left: 24px; }
+li { margin: 6px 0; }
+a { color: #2563eb; }
+figure { margin: 16px 0; }
+figure img { width: 100%; max-height: 420px; object-fit: cover; border-radius: 10px; display: block; background: #e8e8e8; }
+figcaption { font-size: 12px; color: #999; text-align: center; margin-top: 6px; }
+hr { border: none; border-top: 1px solid #e0e0e0; margin: 32px 0; }
+@media (prefers-color-scheme: dark) { hr { border-top-color: #333; } }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #e0e0e0; color: #999; font-size: 13px; }
+@media (prefers-color-scheme: dark) { footer { border-top-color: #333; } }
+.day-list { list-style: none; padding: 0; }
+.day-list li { margin: 0; padding: 16px 4px; border-bottom: 1px solid #e8e8e8; }
+@media (prefers-color-scheme: dark) { .day-list li { border-bottom-color: #2a2a2a; } }
+.day-list a { text-decoration: none; color: inherit; display: block; }
+.day-list a:hover .day-title { color: #2563eb; }
+.day-date { font-size: 13px; color: #999; }
+.day-title { font-size: 17px; font-weight: 600; margin-top: 2px; }
+.hero { margin: 24px 0 8px; }
+.hero p { color: #666; }
+@media (prefers-color-scheme: dark) { .hero p { color: #aaa; } }
+</style>
+</head>
+<body>
+<div class="topbar"><a href="index.html">← 全部早报</a></div>
+<div class="wrap">
+<h1>AI 早报 2026-12-11：Claude Duet 取消排队全面开放，三大厂主动 Agent 全部就位</h1>
+<p>今日概览 · 8 条</p>
+<h2>3 分钟速览</h2>
+<ol>
+<li><strong>Anthropic Claude Duet 取消排队全面开放</strong>：主动式工作 Agent 向 150 多个国家的付费用户开放，继 OpenAI Dots、xAI Grok Bot 之后，第三家大厂把主动 Agent 变成订阅标配。</li>
+<li><strong>谷歌发布 Gemini Transcribe 1 与 Transcribe Live 1</strong>：新一代语音转文字模型，批量转录单次最长 8 小时、93 种语言，非流式词错率降至 2.2%。</li>
+<li><strong>Midjourney V9 成为默认模型</strong>：提示词可长四倍、段落级文字渲染、思考模式与 4K 放大器，网站同步改版，但单张 GPU 成本涨了五成多。</li>
+<li><strong>Black Forest Labs 发布 FLUX 3.1 Video</strong>：一次请求可混用图片、视频片段与音频，生成带声视频，Design Arena 两个参考视频榜首发登顶。</li>
+<li><strong>美司法部起诉书后续：Megaspeed 否认与被起诉商人有关，路透文件显示双方确有业务往来</strong>：约 25 亿美元服务器转运案，英伟达与黄仁勋未被起诉。</li>
+</ol>
+<h2>要闻</h2>
+<blockquote>
+<p><strong>Anthropic Claude Duet 取消排队全面开放：主动 Agent 变成订阅标配</strong></p>
+</blockquote>
+<figure><img src="https://assets.claude.com/1a01745b4fbcfb8d75f0f2a761024720abbd6cb2.jpg?w=2400&h=1260&fit=crop" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>Anthropic 12 月 10 日宣布，主动式工作 Agent Claude Duet 结束研究预览、取消排队，即日起向 Pro、Max、Ultra 与 Team 订阅用户开放，覆盖 150 多个国家（按账单国家计为 153 个），提供 iOS、Android、Mac 与网页版。欧洲经济区、英国与瑞士暂未覆盖，企业版仍需申请私人测试。Duet 默认跑在 Claude Opus 5.5 上，在云端自有电脑与浏览器里工作：整天检查已连接的邮件、日历等工具，主动接活、起草待办，每天早上发一份晨间简报，笔记本合上也在继续工作。相比 10 月的研究预览版，这次有四处改进：完成更多步骤而非只列任务清单；打扰减少约三分之一——开始邮件、日历与文档工作前征求确认的次数减少，需要决策时会附上建议；可以观看它的浏览器、随时接管再交还；与 Claude Code 联动，可启动 Claude Code 会话并收发消息；新增 Tasks 标签页集中管理全部任务。Team 计划将于 12 月 17 日默认开启，管理员可提前关闭；为缓解用量担忧，1 月 8 日前每周给各计划 500 美元额度。</p>
+<p><strong>为什么重要：</strong> OpenAI 9 月底推出 Dots、xAI 8 月推出 Grok Bot 之后，第三家大厂把&quot;主动 Agent&quot;变成了付费订阅的标配，竞争从&quot;等你提问&quot;转向&quot;替你盯着&quot;。代价是 Agent 要常驻你的邮箱和日历——权限与打扰的平衡成了产品本身的一部分，Anthropic 把&quot;少打扰三分之一&quot;当作卖点，说明它也知道这条线踩在哪里。但要注意措辞：Anthropic 没用&quot;正式发布（GA）&quot;这个词，企业版仍是私人测试，欧洲暂无时间表，全面开放不等于全部就位。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://claude.com/resources/articles/claude-duet-waitlist-lifted</li>
+<li>https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/</li>
+</ul>
+<blockquote>
+<p><strong>谷歌发布 Gemini Transcribe 1 与 Transcribe Live 1：转录进入&quot;长音频 + 低错率&quot;的新命名时代</strong></p>
+</blockquote>
+<figure><img src="https://the-decoder.com/wp-content/uploads/2026/12/gemini_transcribe_AA.jpg" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>谷歌 12 月 10 日发布两款语音转文字模型 Gemini Transcribe 1 与 Gemini Transcribe Live 1，取代 Gemini 3.5 Transcribe 系列，并启用新的 Gemini Audio 命名。Live 1 面向实时流式语音 Agent 与电话（8kHz 压缩电话音频），覆盖 88 种语言，在 Voice Arena 上流式词错率与实体准确率均排第一，Artificial Analysis 流式词错率 2.6%（第三），较前代 4.0% 明显下降，说话停下 0.33 秒后即出结果。Transcribe 1 面向批量转录：单次请求可处理最长 8 小时的连续音频，覆盖 93 种语言，非流式词错率 2.2%（前代 2.6%），处理速度比前代快约 30%、约为实时速度的 145 倍；15 分钟内的录音可区分最多 8 位说话人，并提供词级时间戳。两款模型均支持每次请求加入最多 1000 个自定义术语，用于纠正药名、单号、法律条文等专有名词。两款模型已通过 Gemini API、Google AI Studio 与企业版 Gemini 上线，也进入 Gemini 应用与 YouTube 自动字幕（包括 Shorts），随后进入 Chrome 与 Antigravity；价格较前代下降约三成。</p>
+<p><strong>为什么重要：</strong> 转录是语音 Agent 的地基——词错率每降一点，Agent 听错指令、记错数字的概率就降一分；谷歌把这套模型直接铺进 YouTube 字幕与 Gemini 应用，等于用自家产品当最大的试用场。但要注意：榜单成绩来自 Artificial Analysis 与 Voice Arena 的第三方评测，谷歌自报的&quot;快 30%&quot;等数字尚未经独立复核；真正的考验是嘈杂电话线上的短句与专有名词，而不是干净录音室里的基准分。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/</li>
+<li>https://www.aionpulse.com/news/article/01M9GFNQSXCN34X82AKB1MEX6V/</li>
+</ul>
+<blockquote>
+<p><strong>Midjourney V9 成为默认模型：更长提示词、可读文字与思考模式</strong></p>
+</blockquote>
+<figure><img src="https://resource.cometapi.com/console/blog-content/2026/11/2a762734e1574c04b2c2c1741760b299.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>Midjourney 12 月 9 日发布 V9 并设为全站默认，取代自 7 月 24 日起默认的 V8.2。V9 的提示词最长可为 V8.2 的四倍、跟随更准确；支持段落级文字排版与简单图表，海报上的大字终于能读对；新增 Thinking 模式（<code>--thinking</code> 参数或菜单开关），针对特别复杂的任务；4K 放大器取代原来的 Subtle 与 Creative 2K 放大器，SD 图放大 4 倍、HD 图放大 2 倍，统一到 4096px；新版编辑模型更擅长在不同场景间保持人物与角色一致；输入时提示栏内出现实时预览，边打字边看到画面成形。网站同步改版：创建与整理合为一视图，新增可共享的文件夹与工作区。曾订阅过的用户可领 25 张免费图试用。代价在计费表里：HD 图 GPU 时间从 1.3 分钟涨到 2 分钟（约 +54%），4K 放大 2.5 分钟，订阅价不变。</p>
+<p><strong>为什么重要：</strong> V9 是 Midjourney 第一次把&quot;听话&quot;放在&quot;惊喜&quot;前面——更长提示词、思考模式、可读文字，都是在补它相对 Nano Banana 与 GPT Image 的短板；但它仍无 API、无公开基准、不上 Artificial Analysis 榜单，质量只能凭创作者口碑验证。另一点值得盯：按 GPU 时间计费下单张成本涨了五成多，订阅价没变等于变相涨价，重度用户这个月该看一眼用量页。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.midjourney.com/updates</li>
+<li>https://themodelatlas.com/blog/midjourney-v9-explained/</li>
+</ul>
+<blockquote>
+<p><strong>Black Forest Labs 发布 FLUX 3.1 Video：用现成素材拼镜头，参考视频榜首发登顶</strong></p>
+</blockquote>
+<figure><img src="https://bfl.ai/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F2gpum2i6%2Fproduction%2Fd23a72c761ce7eb9d2bd633e448b4cca6690298d-1280x704.webp%3Fw%3D1280%26q%3D75%26fm%3Dwebp&w=3840&q=75" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>Black Forest Labs 12 月 9 日发布 FLUX 3.1 Video，通过 BFL API 上线。一次请求可混用最多 8 个参考——图片、视频片段与音频——生成带同步音轨的视频；也可以纯文本生成、首帧动画，或按文字编辑已有片段。Design Arena 两个参考视频榜（多图转视频、多模态转视频）首发即登顶，Elo 分别为 1338 与 1400；5 秒 720p 视频约 28.1 秒生成，比榜单平均快 2.4 倍以上。输出为 MP4、24fps、5–20 秒，HD 至 4K 共 8 种宽高比；按输出秒计费，12 月 23 日前品质模式五折；企业可授权权重自行部署。</p>
+<p><strong>为什么重要：</strong> 视频生成的竞争焦点已从&quot;画得像&quot;转向&quot;前后一致&quot;——同一张脸、同一件商品在不同镜头里别走样；BFL 把参考物当成一等输入，让广告与电商直接用现成素材拼镜头，这比纯文本提示更贴近制作流程。但要注意：榜单是 Design Arena 的众包投票排名，BFL 自报的速度与一致性尚未经独立测试；公司自己也承认，长视频与多参考提示仍是难点。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://bfl.ai/blog/flux-3-1-video</li>
+<li>https://cryptobriefing.com/black-forest-labs-flux-3-1-video-launch/?utm_source=thecryptoapp</li>
+</ul>
+<h2>技术与洞察</h2>
+<blockquote>
+<p><strong>OpenAI 首次实测每次查询的水电账：典型查询 0.33 瓦时，但平均值是它的近 9 倍</strong></p>
+</blockquote>
+<figure><img src="https://scx1.b-cdn.net/csz/news/800a/2026/an-average-query----wh.jpg" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>OpenAI 12 月 9 日发布首份实测研究（博客加 18 页技术报告），估算 2026 年 7 月 ChatGPT 与 Codex 每次查询的水电用量。样本为当月 0.1% 的查询，数据来自三家云厂商（Google Cloud、Azure、CoreWeave）逾四分之一的推理算力，计入 GPU、服务器、网络、冷却、电力损耗与闲置容量。典型查询（中位数）：0.33 瓦时电（约电视 15 秒）、数据中心现场用水 0.002 毫升（约一粒芝麻）；平均值则高得多：2.9 瓦时、0.97 毫升——因为少数长任务拉高了均值。算上发电用水（仅美国站点）：中位数 0.91 毫升、平均 11 毫升；碳排放中位数 0.15 克二氧化碳当量。3 月至 7 月，平均每次查询用电降 27%、现场用水降 49%，尽管单次查询的 token 数在涨。报告同时列明局限：单月快照、未含训练、API 流量、建数据中心与造芯片；电网水耗与排放只覆盖美国；未披露总量。独立研究者评价：可持续 AI 组织称之为迄今最全面的披露，但总量仍未知。</p>
+<p><strong>为什么重要：</strong> 这是第一家大厂把&quot;每次查询用多少水电&quot;从估算变成实测，还同时公布中位数、平均值与 90 分位数——中位数与平均值差近 9 倍，说明&quot;典型查询&quot;与&quot;重查询&quot;根本不是一回事，任何拿单一数字概括 AI 能耗的说法都站不住。但它仍是 OpenAI 自己量的自己：样本只覆盖四分之一算力、一个月，结论的边界写在报告里，引用时别把边界一起丢了。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf</li>
+<li>https://techxplore.com/news/2026-12-openai-reveals-extent-chatgpt-electricity.html</li>
+</ul>
+<blockquote>
+<p><strong>BFL 首个语言模型 Flung 8B：用画图的方法写字，128 个 token 一块并行生成</strong></p>
+</blockquote>
+<figure><img src="https://miro.medium.com/v2/resize:fit:1400/1*-opEtjv6dtRg7IW6S0U_Sg.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>Black Forest Labs 的首个语言模型 Flung 8B 近日公开：论文 12 月 3 日上 arXiv，权重 12 月 4 日上 Hugging Face，12 月 10 日起获媒体报道。它把 Flux 图像生成背后的流匹配（flow matching）方法用到文本上：不像常规模型逐词生成，而是以 128 个 token 为一块并行去噪；最快设置下每次前向平均生成 6.5 个 token。模型 79 亿参数（计入嵌入层 90 亿），用约 1 万亿开源 token 从头训练，只借用了 Qwen3 的分词器。BFL 称在数学、代码与指令遵循上与同量级开源扩散模型（如 LLaDA）相当或更好；但在较难的测试上仍落后于自回归模型 OLMo 3 7B。经强化学习后，知识测试中的错误答案从 97% 降至 34%。权重以 CC BY-NC 4.0 非商业许可发布，单卡可跑。</p>
+<p><strong>为什么重要：</strong> 扩散式语言模型今年才真正进入实用讨论——Gemini Diffusion、Mercury 在前，Flung 补上了一个&quot;从头训练&quot;的版本，证明图像那套方法可以完整迁移到文本。但它目前只是研究产物：许可禁商用、能力仍落后于同量级自回归模型，BFL 自己说的目标是通往图文统一的模型，而不是当下可用的聊天模型。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://cryptobriefing.com/black-forest-labs-flung-8b-language-model/</li>
+<li>https://oossa.com/en/ai-image-maker-black-forest-labs-builds-a-text-model-from-noise</li>
+</ul>
+<h2>行业动态</h2>
+<blockquote>
+<p><strong>黄仁勋众议院情报委涉密听证：首次承认&quot;英伟达芯片已被转运至中国&quot;，闭门近 3 小时</strong></p>
+</blockquote>
+<figure><img src="https://carnegieendowment.org/static/media/images/jensen-huang-nvidia-ai-capitol-hill-2025-GettyImages-2249801764edited.jpg" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>黄仁勋 12 月 10 日（周四，美东）在众议院常设情报委员会的涉密设施内闭门作证近 3 小时，无笔录、无简报、无直播。按其书面陈述，他首次改口承认：&quot;令人遗憾的是，英伟达芯片已被转运至中国&quot;——与此前两次在国会&quot;不相信 Megaspeed 转运芯片&quot;的说法不同；他同时表示，英伟达将保留提供给区域云服务商的芯片所有权并定期检查（&quot;云服务商不能转售不属于自己的系统&quot;），称与 Alice Huang 的关系是&quot;严重个人错误&quot;、判断失误涉及安全，并就设备保管不当道歉。会后议员表态不一：Himes 称芯片转运是&quot;灾难性的反情报失败&quot;，联邦政府至今仍未就潜在安全漏洞问询黄仁勋；Crawford 称对黄仁勋无法回答部分问题感到失望，但称听证&quot;收集到了新的重要信息&quot;；Fallon 称黄仁勋不应再任 CEO；Crenshaw 称还有很多问题要问（关系、谁知情、她有什么接触权限）。</p>
+<p><strong>为什么重要：</strong> 这是黄仁勋两周内第三次上国会山，也是唯一一场涉密听证——但涉密意味着公众看不到任何实录，只能从议员各自的表态拼图。最实质的新内容是那句承认：从&quot;不相信转运&quot;到&quot;遗憾已被转运&quot;，口径变了，责任归属还没变——他仍称公司遵守出口管制法、配合司法部调查。值得注意的分歧不在&quot;是否走私&quot;，而在&quot;政府有没有问过他&quot;：Himes 的说法如果属实，说明反情报层面的问询至今仍是空白。下一步看 12 月 17 日 Lutnick 的公开听证。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://intelligence.house.gov/2026/12/10/chairman-crawford-statement-on-jensen-huang-testimony-before-house-intel-committee/</li>
+<li>https://www.usatoday.com/story/news/politics/2026/12/10/jensen-huang-house-intelligence-hearing/93167876007/</li>
+</ul>
+<blockquote>
+<p><strong>美司法部起诉书后续：Megaspeed 否认与被起诉商人有关，路透文件显示双方确有业务往来</strong></p>
+</blockquote>
+<figure><img src="https://huarenone.com/wp-content/uploads/2025/12/Image_20251208220341_752_7.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>美国司法部 12 月 8 日在曼哈顿联邦法院解封补充起诉书，指控中国商人 Shuwei &quot;Sam&quot; Shao 与美国服务器制造商超微（Super Micro，据路透）前高管 Yih-Shyan &quot;Wally&quot; Liaw、Ruei-Tsang &quot;Steven&quot; Chang 合谋，将约 25 亿美元装有英伟达 GPU 的服务器转运至中国，违反美国出口管制。起诉书称，Shao 为 Megaspeed 及其中国客户出资采购服务器并协调转运，用自家公司作掩护，部分货物流向与中国军方有关联的企业；涉案服务器包括 B200 与 H200；2025 年 2 月制造商对 Megaspeed 启动合规冻结后，相关方仍通过第三方经纪商继续下单，2025 年 4 月下旬至 5 月中旬数周内即转运逾 5.1 亿美元。Shao 与 Chang 仍在逃，Liaw 候审（已作无罪抗辩），此前一名经纪人已认罪；三人各面临三项共谋罪名，违反《出口管制改革法》一项最高 20 年。12 月 10 日路透报道：Megaspeed 在起诉次日发表声明，否认 Shao 是其雇员或授权代理；但路透查阅的关联公司记录显示，Megaspeed 2024 年 11 月曾授权 Shao 控股的 Lettall 旗下 Letact Cloud 在东南亚营销其算力服务，2024 年 5 月至 2025 年 2 月间有七笔相关交易或业务安排，文件显示 Megaspeed 前高管 Alice Huang 批准了其中一项安排；记录本身未显示走私行为。英伟达、黄仁勋、Megaspeed 与 Alice Huang 均未被起诉。</p>
+<p><strong>为什么重要：</strong> 这是首起与英伟达芯片转运有关的刑事起诉，把国会调查里的&quot;是否走私&quot;从质询变成了法庭指控；同时它也划清了界限——被起诉的是中间商，不是英伟达。Megaspeed 的否认与路透文件之间的张力，仍需法庭与后续调查来解决：起诉书是指控，不是定罪。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china</li>
+<li>https://www.reuters.com/world/china/megaspeed-disavowed-indicted-chinese-exec-records-show-business-dealings-2026-12-10/</li>
+</ul>
+<hr>
+<p>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。</p>
+<footer>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。<br>由 Muse 每日自动生成 · <a href="index.html">归档首页</a></footer>
+</div>
+</body>
+</html>
