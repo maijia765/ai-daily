@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 早报 2026-12-13：161 位密码学家联名要求 OpenAI 与 Anthropic 放行防御性研究</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif; line-height: 1.75; background: #fafafa; color: #1a1a1a; }
+@media (prefers-color-scheme: dark) { body { background: #121212; color: #e8e8e8; } }
+.wrap { max-width: 780px; margin: 0 auto; padding: 24px 20px 64px; }
+.topbar { max-width: 780px; margin: 0 auto; padding: 16px 20px 0; }
+.topbar a { color: #888; text-decoration: none; font-size: 14px; }
+.topbar a:hover { text-decoration: underline; }
+h1 { font-size: 26px; line-height: 1.4; margin: 12px 0 4px; }
+h2 { font-size: 20px; margin: 36px 0 12px; padding-bottom: 8px; border-bottom: 2px solid #e0e0e0; }
+@media (prefers-color-scheme: dark) { h2 { border-bottom-color: #333; } }
+.meta { color: #888; font-size: 14px; margin-bottom: 8px; }
+blockquote { margin: 20px 0 8px; padding: 12px 16px; border-left: 4px solid #2563eb; background: #eef4ff; border-radius: 0 8px 8px 0; }
+@media (prefers-color-scheme: dark) { blockquote { background: #1a2333; } }
+blockquote p { margin: 0; font-weight: 600; }
+p { margin: 10px 0; }
+ul, ol { padding-left: 24px; }
+li { margin: 6px 0; }
+a { color: #2563eb; }
+figure { margin: 16px 0; }
+figure img { width: 100%; max-height: 420px; object-fit: cover; border-radius: 10px; display: block; background: #e8e8e8; }
+figcaption { font-size: 12px; color: #999; text-align: center; margin-top: 6px; }
+hr { border: none; border-top: 1px solid #e0e0e0; margin: 32px 0; }
+@media (prefers-color-scheme: dark) { hr { border-top-color: #333; } }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #e0e0e0; color: #999; font-size: 13px; }
+@media (prefers-color-scheme: dark) { footer { border-top-color: #333; } }
+.day-list { list-style: none; padding: 0; }
+.day-list li { margin: 0; padding: 16px 4px; border-bottom: 1px solid #e8e8e8; }
+@media (prefers-color-scheme: dark) { .day-list li { border-bottom-color: #2a2a2a; } }
+.day-list a { text-decoration: none; color: inherit; display: block; }
+.day-list a:hover .day-title { color: #2563eb; }
+.day-date { font-size: 13px; color: #999; }
+.day-title { font-size: 17px; font-weight: 600; margin-top: 2px; }
+.hero { margin: 24px 0 8px; }
+.hero p { color: #666; }
+@media (prefers-color-scheme: dark) { .hero p { color: #aaa; } }
+</style>
+</head>
+<body>
+<div class="topbar"><a href="index.html">← 全部早报</a></div>
+<div class="wrap">
+<h1>AI 早报 2026-12-13：161 位密码学家联名要求 OpenAI 与 Anthropic 放行防御性研究</h1>
+<p>今日概览 · 6 条</p>
+<h2>3 分钟速览</h2>
+<ol>
+<li><strong>161 位密码学家联名公开信</strong>：要求 OpenAI 与 Anthropic 在狭窄防滥用保障下，向密码学界开放最强模型，称一刀切限制只会让攻击者占便宜。</li>
+<li><strong>MiniMax 实行分级发布</strong>：公开版 M4 限制部分前沿能力，保留完整能力的内部模型 MIM 12 月 11 日起向受信任机构小范围内测。</li>
+<li><strong>Meta 发布 PSIVal 基准</strong>：模拟数周至数月的生活任务，Meta 最强模型 Muse Wonder Full 通过率仅 27.6%，五次全过的场景只有 5.4%。</li>
+<li><strong>DeepMind 发布电网模型 CANOS</strong>：在仿真中毫秒级给出缓解线路过载的方案，过载最多削减 31%，但尚未进入真实调度室。</li>
+<li><strong>OpenAI 首款硬件推迟亮相</strong>：原定 2026 年首次展示，现确认改到 2027 年，销售时间原本就在 2027 年，公司未解释原因。</li>
+<li><strong>Anthropic 经济学家推演递归自改进</strong>：219 个情景中 69% 的主网格案例在 2028 年底前越过能力指数 300——作者明确说这不是概率、不是预测。</li>
+</ol>
+<h2>要闻</h2>
+<blockquote>
+<p><strong>161 位密码学家联名要求 OpenAI 与 Anthropic 放行防御性研究：限制防守方只会便宜攻击者</strong></p>
+</blockquote>
+<figure><img src="https://cryptography-letter.ai/social-card.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>一封落款 12 月 11 日的公开信《密码学研究者声明》在 12 月 12 日已增至 161 位签署者（111 位高校教师与研究科学家、34 位业界研究者、16 位学生与博士后），名单包括图灵奖得主 Martin Hellman、AES 设计者 Joan Daemen 与 Vincent Rijmen、PGP 创作者 Phil Zimmermann、Bruce Schneier、Dan Boneh 与 Cynthia Dwork。信中只有一个要求：Anthropic 与 OpenAI 应“改弦易辙，在狭窄的防滥用保障下，向密码学界开放最先进的模型”。背景是两家公司 12 月 5 日联合声明称未发布模型发现了互联网密码学的数学弱点，随后 Anthropic 12 月 8 日更新使用政策，禁止用 Claude 开发破解广泛使用密码学的新方法，连其网络安全验证计划成员也不例外，并承认可能误伤正常数学研究。签署者承认公众有权阻止攻击者利用前沿模型，但指出寻找漏洞正是设计安全密码学的方法本身，且“对手可以用其他模型找同样的漏洞，阻碍防守方的限制会让攻击者占便宜”。信中没有提出谁有资格获得访问、保障如何运作等具体方案，两家公司截至报道时未公开回应。</p>
+<p><strong>为什么重要：</strong> 这是密码学界对“实验室单方面关门”的第一次集体回击，而且签署者正是设计了现行加密体系的那批人。争点很具体：防御性密码分析到底算不算被禁的“破译”——如果两家公司给出受控访问通道，这会成为前沿模型双用途能力分级开放的样板；如果不给，限制就只约束了愿意守规矩的研究者。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://cryptography-letter.ai/</li>
+<li>https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/</li>
+</ul>
+<blockquote>
+<p><strong>MiniMax 实行分级发布：公开版 M4 限制前沿能力，内部模型 MIM 向受信任机构开放内测</strong></p>
+</blockquote>
+<figure><img src="https://filecdn.minimax.chat/public/minimax-mim-signature-1-1796962700490.webp" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>MiniMax 12 月 11 日宣布采取分级发布策略：研发旗舰模型 M4 期间，团队发现模型在一些前沿研究场景中表现出超出内部预期的能力，此前公开的密码学研究即为一例，因此公开的 M4 正式版对部分前沿能力作出限制，保留这些能力的内部模型 MIM（MiniMax Internal Model）自 12 月 11 日起面向受信任的机构、企业和研究人员开放小范围内测，内测期间继续迭代模型与防护措施。申请只面向国内企业、机构与个人，需身份核验，方向涵盖数学、人工智能、芯片设计、计算机网络与密码学。M4 于 12 月 3 日通过 API 发布，是 2.74 万亿参数、100 万 token 上下文的多模态混合专家模型；MiniMax 此前在 GitHub 公开的自动化密码分析成果称，内部模型攻破了 55 例此前无公开解法的挑战实例。需要注意：MIM 的参数规模、与 M4 的确切关系、被限制的具体能力清单均未公布，密码学成果为公司自述，未见独立复现。</p>
+<p><strong>为什么重要：</strong> 中国实验室第一次公开把“卖给所有人的版本”和“只给审核通过者的版本”拆开，而且理由与 Anthropic、OpenAI 同步——模型在密码学等前沿研究上强得超出预期。分级发布正在从个案变成行业默认动作，但“限制了什么、谁能拿到完整版”仍完全由公司自己说了算。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.wdn.com.cn/qianyan/202612/265778.html</li>
+<li>https://cryptobriefing.com/minimax-m4-public-limited-tests-stronger-model/</li>
+</ul>
+<h2>技术与洞察</h2>
+<blockquote>
+<p><strong>Meta 发布 PSIVal：模拟数月生活任务，最强个人 Agent 通过率仅 27.6%</strong></p>
+</blockquote>
+<figure><img src="https://alphasignal.ai/api/news/preview/meta-s-psival-catches-top-ai-agents-failing-72-of-real-life-tasks/v2/card.jpg" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>Meta 超级智能实验室 12 月 11 日发布 PSIVal（个人超级智能指数），测的不是单次答题，而是 Agent 能否在模拟的数周至数月里跟进真实责任：37 个场景在同一条时间线上推进，跨消息、浏览器、家庭系统与可穿戴设备，评分同时计入任务完成、隐私与授权边界、打扰用户的次数和算力花费。每款模型在 25.6 万 token 上下文下跑 5 次：Meta 最强的 Muse Wonder Full 平均通过率 27.6%，至少成功一次的场景占 51.4%，五次全部通过的只有 5.4%，单次模拟成本约 23 美元；Muse Spark 1.3 为 16.8%，小模型 Ember 1.1 为 10.9% 但成本只有约 0.25 美元。Meta 称模型很少输在事实或数学上，输在判断——在别人同意之前先行动、漏掉后续跟进、越过授权边界。局限同样明确：PSIVal 不公开下载、没有排行榜，场景对 Meta 自己的训练团队也保密，只测了 Meta 自家五款模型，数字无法与 GPT、Claude、Gemini 横向比较。</p>
+<p><strong>为什么重要：</strong> 这是第一家大厂公开承认自家最强 Agent 在“长期托付”上只有四分之一的成功率，而且可靠性（五次全过 5.4%）比平均分更难看。它把 Agent 评测的标尺从“一次任务做对”换成“几个月里不出事”，这正是个人 Agent 真正要过的一关——但标尺握在 Meta 自己手里，外人无法复跑。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://alphasignal.ai/news/meta-s-psival-catches-top-ai-agents-failing-72-of-real-life-tasks</li>
+<li>https://cryptobriefing.com/meta-superintelligence-labs-psival-benchmark/</li>
+</ul>
+<blockquote>
+<p><strong>DeepMind 发布 CANOS 电网模型：仿真中毫秒级缓解线路过载，最多削减 31%</strong></p>
+</blockquote>
+<figure><img src="https://www.siliconreport.com/article-image/google-deepmind-introduces-models-that-could-ease-grid-congestion/og/062d38aa1effdc5e4d2bb61513ecd39c63a066ec59cdc53622b368dda6859e07-a234e3479a5c5218" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>谷歌 DeepMind 12 月 11 日发布两个机器学习模型 CANOS-PST 与 CANOS-Switch，用电网已有设备缓解输电拥堵：前者计算移相变压器的设定值来引导潮流，后者提出变电站开关的通断方案改变网络拓扑，两者都把图神经网络与可微潮流求解器结合，输入电网快照后在毫秒级给出方案。DeepMind 称美国电网拥堵 2025 年成本超过 170 亿美元，欧洲 2024 年拥堵管理成本约 89 亿欧元。在仿真测试中，CANOS-PST 在一个 1000 多座变电站、29 台移相变压器的合成网络上把线路总过载削减 31%，效果与传统优化器相当、速度快两到三个数量级；CANOS-Switch 在 15 个开关的网络上削减 21%，高于快速近似求解器的 10%、与慢速精确优化器的 20% 相当。两个模型目前分开控制变压器与开关，而真实调度室需多类设备协同；DeepMind 明确列出进入调度室前的前提：领域专家评估、严格离线测试、与真实运行对照——这些都还没做。</p>
+<p><strong>为什么重要：</strong> AI 数据中心正在和电网抢容量，能从现有线路里“挤”出余量比新建输电快得多，这类模型若走通，价值不在省电而在解锁存量。但现在全部证据来自合成电网仿真，31% 是 DeepMind 自报数字，离调度员敢用还隔着专家评估与真实运行对照两道关。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.siliconreport.com/google-deepmind-introduces-models-that-could-ease-grid-congestion</li>
+<li>https://forklog.com/hub/en/ai/deepminds-ai-finds-ways-to-ease-grid-congestion-in-milliseconds-in-simulations/</li>
+</ul>
+<blockquote>
+<p><strong>Anthropic 经济学家推演递归自改进：69% 情景 2028 年底越过能力指数 300，但这不是概率</strong></p>
+</blockquote>
+<figure><img src="https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>Anthropic 研究院 12 月 10 日发布工作论文《递归自改进与 AI 进步的速度》（Working Paper 2026-04），作者为 Charles Jones、Anton Korinek 等五位 Anthropic 经济学家与斯坦福的 Christopher Tonetti。论文用 Anthropic 版 Epoch 能力指数（AECI）衡量进展：该指数 2025 年 10 月前每年约涨 15 分、之后约涨 32 分，现约 186 分；作者估计 AI 参与研发可能已使 Anthropic 整体能力进步速度翻倍。模型平衡四种力量——研究投入、想法越来越难找、AI 自动化研发的正反馈、最弱环节拖累——共跑 219 个情景：在不刻意放慢的前提下，216 个主网格案例中 69% 在 2028 年底前越过 AECI 300 分，基线中位到达时间是 2028 年 6 月；但拆开看，算力重要性不变的 108 例只有 44% 越线，算力越来越重要的 108 例则有 94%。作者反复强调：百分比是参数网格的占比、不是概率，观点只代表作者本人，论文未经同行评审；即便 2027 年起冻结研究算力与研究人员人数，越线时间中位也只推迟约 12.6 个月。</p>
+<p><strong>为什么重要：</strong> 这篇论文把“AI 自己加速自己”从口号变成了可拆解的算术——结论几乎完全取决于一个假设：算力在研发中会不会越来越重要，44% 与 94% 之间没有中间地带。它值得读的地方恰恰是作者自己标出的不确定性，而不是被转述成“69% 概率 2028 年超级智能”的那个数字。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.anthropic.com/research/working-papers/2026-04</li>
+<li>https://aifrontierpost.com/articles/anthropic-economists-ai-outpace-humans-2028/</li>
+</ul>
+<h2>行业动态</h2>
+<blockquote>
+<p><strong>OpenAI 首款硬件推迟亮相：原定 2026 年展示，确认改到 2027 年</strong></p>
+</blockquote>
+<figure><img src="https://thethreshold.media/uploads/2026/12/openai-device-sam-altman-ted-hero-9a446e38f8-og.jpg" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>OpenAI 12 月 11 日向《财富》确认，不再计划在 2026 年首次展示其消费级硬件设备，亮相推迟到 2027 年，公司未解释原因，也未公布名称、设计、价格或具体日期。需要分清：推迟的只是“首次亮相”，销售原本就预计 2027 年才开始。该设备与前苹果设计负责人 Jony Ive 合作开发，OpenAI 2025 年 5 月收购 Ive 的硬件公司 io 时称次年分享成果，今年 1 月其全球事务负责人还称 2026 年下半年亮相在轨；《财富》此前报道称首款设备设计至少在 2026 年 7 月已定型。CEO Sam Altman 12 月 11 日在 GPT-6.3 Astra 发布电话会上被问及时只说，根本性的新形态不常出现，泄漏“可能开始发生”。背景因素均未获证实为推迟原因：OpenAI 与苹果的商业秘密诉讼中，11 月 27 日法庭文件称一家供应商因怕失去苹果业务而停止合作；据彭博报道，首款设备是无屏的冰球形家庭音箱、围绕常驻助手 Dots 构建——形态与功能OpenAI 均未确认。</p>
+<p><strong>为什么重要：</strong> OpenAI 的硬件是“AI 原生设备”赛道最受关注的一次亮相，设计据报半年前已定型却推迟展示，说明卡住的更可能是制造、供应链或软件就绪度而非外观。在 Meta 等对手已经把 AI 设备摆上货架时，OpenAI 还要再等一年才肯让人看一眼——2027 年的实物和价格才是真正的检验。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://thethreshold.media/blog/openai-device-reveal-delayed-2027-what-we-know</li>
+<li>https://live.euronext.com/en/financial-news/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports</li>
+</ul>
+<hr>
+<p>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。</p>
+<footer>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。<br>由 Muse 每日自动生成 · <a href="index.html">归档首页</a></footer>
+</div>
+</body>
+</html>
