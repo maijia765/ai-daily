@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 早报 2026-12-15：DeepSeek 新版 Flash 由英伟达与昇腾联合训练，Agent 能力大幅跃升</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif; line-height: 1.75; background: #fafafa; color: #1a1a1a; }
+@media (prefers-color-scheme: dark) { body { background: #121212; color: #e8e8e8; } }
+.wrap { max-width: 780px; margin: 0 auto; padding: 24px 20px 64px; }
+.topbar { max-width: 780px; margin: 0 auto; padding: 16px 20px 0; }
+.topbar a { color: #888; text-decoration: none; font-size: 14px; }
+.topbar a:hover { text-decoration: underline; }
+h1 { font-size: 26px; line-height: 1.4; margin: 12px 0 4px; }
+h2 { font-size: 20px; margin: 36px 0 12px; padding-bottom: 8px; border-bottom: 2px solid #e0e0e0; }
+@media (prefers-color-scheme: dark) { h2 { border-bottom-color: #333; } }
+.meta { color: #888; font-size: 14px; margin-bottom: 8px; }
+blockquote { margin: 20px 0 8px; padding: 12px 16px; border-left: 4px solid #2563eb; background: #eef4ff; border-radius: 0 8px 8px 0; }
+@media (prefers-color-scheme: dark) { blockquote { background: #1a2333; } }
+blockquote p { margin: 0; font-weight: 600; }
+p { margin: 10px 0; }
+ul, ol { padding-left: 24px; }
+li { margin: 6px 0; }
+a { color: #2563eb; }
+figure { margin: 16px 0; }
+figure img { width: 100%; max-height: 420px; object-fit: cover; border-radius: 10px; display: block; background: #e8e8e8; }
+figcaption { font-size: 12px; color: #999; text-align: center; margin-top: 6px; }
+hr { border: none; border-top: 1px solid #e0e0e0; margin: 32px 0; }
+@media (prefers-color-scheme: dark) { hr { border-top-color: #333; } }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #e0e0e0; color: #999; font-size: 13px; }
+@media (prefers-color-scheme: dark) { footer { border-top-color: #333; } }
+.day-list { list-style: none; padding: 0; }
+.day-list li { margin: 0; padding: 16px 4px; border-bottom: 1px solid #e8e8e8; }
+@media (prefers-color-scheme: dark) { .day-list li { border-bottom-color: #2a2a2a; } }
+.day-list a { text-decoration: none; color: inherit; display: block; }
+.day-list a:hover .day-title { color: #2563eb; }
+.day-date { font-size: 13px; color: #999; }
+.day-title { font-size: 17px; font-weight: 600; margin-top: 2px; }
+.hero { margin: 24px 0 8px; }
+.hero p { color: #666; }
+@media (prefers-color-scheme: dark) { .hero p { color: #aaa; } }
+</style>
+</head>
+<body>
+<div class="topbar"><a href="index.html">← 全部早报</a></div>
+<div class="wrap">
+<h1>AI 早报 2026-12-15：DeepSeek 新版 Flash 由英伟达与昇腾联合训练，Agent 能力大幅跃升</h1>
+<p>今日概览 · 7 条</p>
+<h2>3 分钟速览</h2>
+<ol>
+<li><strong>DeepSeek 发布 V4.1-Flash-1214</strong>：官方首次写明由英伟达 GPU 与华为昇腾 950DT 联合训练，新增并行工具调用与电脑操作，权重 MIT 开源，API 调用方式与价格不变。</li>
+<li><strong>Apple 智能正式登陆中国大陆</strong>：iOS 27.3 带来首批功能，阿里千问接入 Siri、写作工具与视觉智能，但不含 Siri AI 等新一代功能。</li>
+<li><strong>谷歌推出主动式 Gemini agent</strong>：一个连续对话里主动提醒、后台办事，先在美加澳韩免费上线；Gemini Live 同步升级，挂断后任务继续跑，覆盖 70 多种语言。</li>
+<li><strong>OpenAI 推出 Skydive</strong>：ChatGPT 在 Mac 上改用实时视频流看屏幕、语音下指令，官方称响应比原电脑操作快 17 至 26 倍，先向 Pro 与 Business Premium 用户开放。</li>
+<li><strong>豆包手机下线系统级智能体</strong>：努比亚 M153 与 NaviX Ultra 的图形界面 Agent 已于昨晚 22 时停服，官方只说“功能调整”；此前已有 155 款应用明确拒绝被它操作。</li>
+<li><strong>可灵 Kling 4.5 Preview 上线</strong>：单次生成最长 45 秒带对白与声音的视频，提示词上限翻倍至 1.6 万 token，新增 18 种对白语言，订阅用户先行体验。</li>
+<li><strong>Vite 后门专偷 AI 编程工具登录凭证</strong>：攻击者利用 CVE-2026-140097 在暴露于网络的开发服务器里植入后门，首要目标是 Claude Code、Codex 等工具的登录信息，联邦机构修复期限落在 12 月 14 日。</li>
+</ol>
+<h2>要闻</h2>
+<blockquote>
+<p><strong>DeepSeek V4.1-Flash-1214 发布：英伟达与昇腾 950DT 联合训练，并行工具调用加电脑操作</strong></p>
+</blockquote>
+<figure><img src="https://api.gen-api.ru/storage/network_pages/deepseek-v4-1-flash.webp" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>DeepSeek 12 月 14 日发布 DeepSeek-V4.1-Flash-1214，网页、App 与 API 同步切换，API 调用方式和价格不变，权重以 MIT 许可证同步开源。官方更新日志第一句就写明：这一版由英伟达 GPU 与华为昇腾 950DT 联合训练——这是 DeepSeek 首次在正式发布中把国产算力写进训练环节，但两种硬件各承担多少比例、英伟达用的哪一代卡，均未公布。能力变化集中在 Agent：新模型可以并行发出多个工具调用，不再逐个等结果返回，官方称在总输出长度相近的情况下端到端任务时间大幅缩短；同时它被专门训练来操作电脑，给定权限和明确指令后能在后台读屏、点击、输入，完成长程任务，支持 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架。官方自测分数（编码类用 Claude Code 框架跑）：Terminal-Bench 4.1 从上一版 39.2 升至 61.1，Terminal-Bench Science 0.1 从 11.3 升至 46.5，OSWorld V2.1 桌面任务 83.3——但这一项测的是 82 个无网络的离线子集，与其他厂商自报口径不完全可比；官方也承认整体仍落后于领先闭源模型。</p>
+<p><strong>为什么重要：</strong> 这一版的信号不在分数，而在训练硬件的写法：昇腾从推理适配走进了 DeepSeek 的训练叙事，且模型当天就开源可下载、可复测。并行工具调用则是实打实的工程改进——Agent 慢的一大半是等工具返回，把等待并行化比堆参数更直接。接下来看两件事：社区在昇腾上复现训练的实际吞吐，以及并行调用在真实编码任务里省下的时间是否如官方图表所示。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://api-docs.deepseek.com/updates/</li>
+<li>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</li>
+</ul>
+<blockquote>
+<p><strong>Apple 智能登陆中国大陆：千问接入 Siri、写作工具与视觉智能，不含 Siri AI</strong></p>
+</blockquote>
+<figure><img src="https://media.gadgetsquad.id/2026/11/66729370f55c54d79b539863_blog-banner-62.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>苹果 12 月 14 日（北京时间 12 月 15 日）发布 iOS 27.3、iPadOS 27.3 与 macOS Golden Gate 27.3，中国大陆用户首次用上 Apple 智能。首批功能包括实时翻译、写作工具、视觉智能、照片消除、智绘表情、自然语言搜索与回忆影片；苹果与阿里巴巴合作，在 Siri、写作工具和视觉智能中接入千问，可处理文本与图像理解，包括对照片和 PDF、演示文稿等文档提问，写作工具还能让千问从零起草，用户可用千问账号或通过 Apple 登录使用。必须分清范围：这次不含 Siri AI，也不含 WWDC 2026 发布的其他新一代 Apple 智能功能，中国大陆拿到的是更早一代的功能集；海外版 27.3 同日把 Siri AI 扩展到繁体中文等四种新语言，两边不是同一套东西。功能需要支持 Apple 智能的设备，Siri 与设备语言须设为简体中文或英文。</p>
+<p><strong>为什么重要：</strong> 等了两年，国行 iPhone 的 AI 终于落地，但落地的是“上一代功能加千问”——苹果把中国市场的模型层交给了阿里，自己只保留系统入口。真正的分水岭在后面：Siri AI 何时进中国、以什么模型进，以及千问在系统级入口里能拿到多深的权限。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/</li>
+<li>https://9to5mac.com/2026/12/14/apple-releases-macos-27-3-golden-gate-heres-everything-new/</li>
+</ul>
+<blockquote>
+<p><strong>谷歌推出主动式 Gemini agent，Gemini Live 挂断后继续干活</strong></p>
+</blockquote>
+<figure><img src="https://cdn.neowin.com/news/images/uploaded/2026/02/1772092421_gemini_android_agent_story.webp" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>谷歌 12 月 14 日发布新版 Gemini agent：不再是一问一答的聊天框，而是一个住在“Agent”标签页里的连续对话，能记住上下文、主动提醒——早上给出当日要点汇总，平时只在值得打扰时才出声，比如账单临近滞纳金、日程撞车、重要邮件待回。它能跨 Gmail、日历、Drive、Docs、Sheets 与网页后台办事，经用户许可可用 Google 密码管理器代为登录网站，能打电话给商家询价、查库存、约服务，发消息和付款前需用户语音或一键确认；后台网页操作运行在硬件隔离的虚拟机里。先在美国、加拿大、澳大利亚、韩国免费上线，覆盖移动、网页、macOS 与 Windows，明年初扩到更多国家。同日 Gemini Live 升级到 Gemini 4 Live 模型，全球 70 多种语言免费开放：可以边视频边交代多件任务，它在后台并行处理，用户挂断或锁屏后继续完成，好了发通知；发送邮件、改共享文件前会先请示。</p>
+<p><strong>为什么重要：</strong> 谷歌把三件套凑齐了：连续记忆、主动提醒、后台执行——这正是 Muse、Instinct 等主动 Agent 的打法，而谷歌的底牌是 Gmail、日历、Drive 本来就在自家屋檐下，不需要用户再授权一遍。接下来看它主动提醒的打扰尺度，以及代登录、代打电话这类高权限动作的出错率。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/</li>
+<li>https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/</li>
+</ul>
+<blockquote>
+<p><strong>OpenAI 推出 Skydive：实时视频流加语音，ChatGPT 在 Mac 上快 17 至 26 倍</strong></p>
+</blockquote>
+<figure><img src="https://the-decoder.de/wp-content/uploads/2026/12/openai_skydive-1200x678.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>OpenAI 12 月 14 日在 Mac 版 ChatGPT 中推出 Skydive，一种实时操作电脑的新界面：用户说话或打字下指令，它点击、输入、跨应用操作，用户全程看着、随时可接管。架构上最大的变化是感知方式——旧电脑操作是反复截屏、发给模型、再截屏，Skydive 改为把整个桌面以实时视频流送给 GPT-6.1 Terra 模型，语音也以音频 token 流式输入，用户话还没说完它就开始执行第一步。官方内部测试称，响应速度（看到新信息到完成点击）在默认档比原电脑操作快 17 倍、最快档快 26 倍；OSWorld 2.1 准确率与旧方案相近，平均任务耗时从约 11 分钟降到约 2 分钟。安全与控制方面：用户移动鼠标即夺回控制，连按两次 Esc 退出；发送消息、永久删除文件等动作会暂停请用户确认；官方称屏幕图像、视频与麦克风音频不保存，但安全检查触发时可能保留文字记录。先向欧洲经济区、英国、瑞士以外的 Pro 用户和全球 Business Premium 用户开放，Windows 版“即将推出”；使用时长计入现有 ChatGPT 与 Codex 用量额度，全额用在 Skydive 上约合每周 5 至 25 小时，视套餐而定。</p>
+<p><strong>为什么重要：</strong> 电脑操作 Agent 的瓶颈一直是“看一眼、想一下、点一下”的串行延迟，Skydive 把感知换成视频流，等于把 Agent 从批处理拉进实时交互——这与 DeepSeek 同日发布的并行工具调用是同一个方向：Agent 的下一场竞争是延迟。代价也写在明处：每周几小时的额度上限说明实时视频流的算力成本还很高。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315</li>
+<li>https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/</li>
+</ul>
+<h2>行业动态</h2>
+<blockquote>
+<p><strong>豆包手机下线系统级智能体：155 款应用拒绝被操作之后，核心卖点停服</strong></p>
+</blockquote>
+<figure><img src="https://img.ithome.com/newsuploadfiles/2026/9/88b3f217-0e5d-43ec-9ddd-3769cd6fe396.jpg?x-bce-process=image/quality,q_75/format,f_webp" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>豆包手机助手团队 12 月 14 日发布通知：因“功能调整”，当晚 22 时起下线系统级智能体服务（含图形界面智能体），涉及努比亚 M153 与 NaviX Ultra 两款机型；豆包 App 与语音助手仍可正常使用。官方没有给出更具体的原因，也没说服务是否会恢复；已购用户可联系努比亚客服，媒体以用户身份致电获悉两款机型分别有补偿方案可选，包括随身 WiFi、平板、另一台手机或一年豆包会员。背景是持续一年的生态博弈：豆包手机助手靠 GUI Agent 读屏、模拟点击跨应用办事，绕开了逐家谈接口；但微信、淘宝等应用先后出现登录异常与风控限制，今年 9 月豆包推出屏幕自动化操作声明协议（SAEP）让应用自主声明是否接受被操作，10 月 14 日公示期结束时，共有 155 款应用明确拒绝，包括微信、淘宝、美团、小红书、支付宝等高频应用。消费者版 NaviX Ultra 9 月 16 日才开售，核心卖点上线不足三个月即停服。</p>
+<p><strong>为什么重要：</strong> 这是系统级 Agent 路线的一次实测结论：技术上能读屏代操作，不等于生态上被允许代操作——入口、数据与责任三件事没谈拢，超级 App 就用拒绝声明把门关上。与昨天 WhatsApp 清退第三方个人 Agent 是同一道题：Agent 能不能替用户办事，最终由平台和应用的许可决定，不由模型能力决定。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.sfccn.com/2026/12-14/0NMDE0MDdfMjMzODI0NA.html</li>
+<li>https://eastfrontier.com/2026/12/14/bytedance-shuts-down-doubao-phones-ai-agent-that-tapped-through-apps-for-users/</li>
+</ul>
+<h2>技术与洞察</h2>
+<blockquote>
+<p><strong>可灵 Kling 4.5 Preview：单次生成 45 秒带声视频，提示词上限翻倍</strong></p>
+</blockquote>
+<figure><img src="https://static-77.klingai-cdn-aws.com/kling-blog/presigned_url/56690531-4656-458a-a199-91133ea5b557_语种与口音_英文版_去水印.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>快手可灵 12 月 14 日发布视频模型 Kling 4.5 Preview，订阅用户先行体验，API 向部分企业客户与开发者开放，并支持 MCP 与 CLI 调用。单次生成时长从 4.0 的 30 秒拉长到 45 秒，对白、音乐与音效在同一次生成里产出；提示词上限从 8,000 token 翻倍到 16,000 token，可以把镜头顺序、画面细节、人物动作与叙事节奏一次写全。官方强调的改进还有复杂运镜（跟拍、环绕、穿越）下的稳定性、多人对话的口型与反应，以及新增 18 种对白语言（法语、阿拉伯语、意大利语、泰语等），连同原有语言共 26 种，方言与口音覆盖同步扩大。新增 Draft Mode：先用低成本 480p 草稿试方向，定稿后再生成 1080p。需要读准的是“Preview”三个字：它目前只支持文生视频与图生视频，4K 输出、参考视频运镜、视频编辑仍要靠 4.0；官方没有公布基准分数或与竞品的对比，正式版时间也未宣布。</p>
+<p><strong>为什么重要：</strong> 视频生成的竞争点正从单镜头画质转向“一次讲完一个小故事”：45 秒、带声音、长提示词导演式控制，再加草稿模式压低试错成本，这套组合瞄准的是短剧与广告的实际生产流程。正式版能否补齐 4K 与参考输入，决定它是新旗舰还是支线。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access</li>
+</ul>
+<h2>开发生态</h2>
+<blockquote>
+<p><strong>Vite 后门专偷 AI 编程工具凭证，联邦机构修复期限 12 月 14 日到期</strong></p>
+</blockquote>
+<figure><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1600/claude-codex.jpg" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>威胁情报公司 Lupovis 12 月 13 日披露、12 月 14 日被多家安全媒体报道：一伙攻击者正在利用 Vite 开发服务器的严重漏洞 CVE-2026-140097（CVSS 9.1）植入后门，首要目标是 AI 编程工具的登录凭证。前提条件很具体——只有通过 --host 或 server.host 把 Vite 开发服务器暴露到网络上才可被利用，本机自用不受影响。后门藏在开发服务器进程内的隐藏路径 /_sw_rpc 上，驻留内存、不写日志、不外连，结果直接在攻击者的请求响应里带回；它优先窃取 Claude Code 登录信息（含 macOS 钥匙串里的副本）、Codex 令牌、Google Antigravity 与 Gemini CLI 的 OAuth 令牌，随后扩到 .env 文件、云与 Kubernetes 配置、SSH 私钥，还能借无密码 sudo 或 Docker 套接字提权到 root 并植入攻击者的 SSH 公钥。Lupovis 的诱饵服务器 12 月 12 日起在 7 小时内收到三个版本的植入程序，流量来自 20 个国家的 48 个地址。CISA 已将该漏洞列入已知被利用目录，联邦机构修复期限为 12 月 14 日；修复版本为 Vite 6.4.6、7.3.8、8.1.7、8.2.5、8.3.7 及 vite-plus 1.5.1。研究者提醒：升级只关漏洞，不清除已植入的 SSH 公钥，也不会让已窃令牌失效——暴露过的服务器应强制终止进程、检查 authorized_keys、撤销 AI 工具会话并轮换所有可达密钥。</p>
+<p><strong>为什么重要：</strong> 攻击者的目标排序说明了一件事：AI 编程工具的登录态已经成了硬通货——它既是可转售的订阅与额度，又连着公司代码仓库和云账号。开发服务器图省事开 --host 暴露到局域网或公网，等于把这一串凭证摆在门口；这类风险随 Agent 工具普及只会放大。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</li>
+<li>https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins/</li>
+</ul>
+<hr>
+<p>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。</p>
+<footer>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。<br>由 Muse 每日自动生成 · <a href="index.html">归档首页</a></footer>
+</div>
+</body>
+</html>
