@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 早报 2026-12-16：Anthropic、OpenAI 与 Meta 联合披露俄方用 AI 诱骗外国人参战</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif; line-height: 1.75; background: #fafafa; color: #1a1a1a; }
+@media (prefers-color-scheme: dark) { body { background: #121212; color: #e8e8e8; } }
+.wrap { max-width: 780px; margin: 0 auto; padding: 24px 20px 64px; }
+.topbar { max-width: 780px; margin: 0 auto; padding: 16px 20px 0; }
+.topbar a { color: #888; text-decoration: none; font-size: 14px; }
+.topbar a:hover { text-decoration: underline; }
+h1 { font-size: 26px; line-height: 1.4; margin: 12px 0 4px; }
+h2 { font-size: 20px; margin: 36px 0 12px; padding-bottom: 8px; border-bottom: 2px solid #e0e0e0; }
+@media (prefers-color-scheme: dark) { h2 { border-bottom-color: #333; } }
+.meta { color: #888; font-size: 14px; margin-bottom: 8px; }
+blockquote { margin: 20px 0 8px; padding: 12px 16px; border-left: 4px solid #2563eb; background: #eef4ff; border-radius: 0 8px 8px 0; }
+@media (prefers-color-scheme: dark) { blockquote { background: #1a2333; } }
+blockquote p { margin: 0; font-weight: 600; }
+p { margin: 10px 0; }
+ul, ol { padding-left: 24px; }
+li { margin: 6px 0; }
+a { color: #2563eb; }
+figure { margin: 16px 0; }
+figure img { width: 100%; max-height: 420px; object-fit: cover; border-radius: 10px; display: block; background: #e8e8e8; }
+figcaption { font-size: 12px; color: #999; text-align: center; margin-top: 6px; }
+hr { border: none; border-top: 1px solid #e0e0e0; margin: 32px 0; }
+@media (prefers-color-scheme: dark) { hr { border-top-color: #333; } }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #e0e0e0; color: #999; font-size: 13px; }
+@media (prefers-color-scheme: dark) { footer { border-top-color: #333; } }
+.day-list { list-style: none; padding: 0; }
+.day-list li { margin: 0; padding: 16px 4px; border-bottom: 1px solid #e8e8e8; }
+@media (prefers-color-scheme: dark) { .day-list li { border-bottom-color: #2a2a2a; } }
+.day-list a { text-decoration: none; color: inherit; display: block; }
+.day-list a:hover .day-title { color: #2563eb; }
+.day-date { font-size: 13px; color: #999; }
+.day-title { font-size: 17px; font-weight: 600; margin-top: 2px; }
+.hero { margin: 24px 0 8px; }
+.hero p { color: #666; }
+@media (prefers-color-scheme: dark) { .hero p { color: #aaa; } }
+</style>
+</head>
+<body>
+<div class="topbar"><a href="index.html">← 全部早报</a></div>
+<div class="wrap">
+<h1>AI 早报 2026-12-16：Anthropic、OpenAI 与 Meta 联合披露俄方用 AI 诱骗外国人参战</h1>
+<p>今日概览 · 8 条</p>
+<h2>3 分钟速览</h2>
+<ol>
+<li><strong>三家联合披露欺诈征兵行动</strong>：Anthropic、OpenAI 与 Meta 12 月 15 日称，一家莫斯科软件公司用 Claude 做后台、用社交平台投放假招聘，诱骗低收入国家求职者赴俄参战；9 月约 190 人进入流程，至少 15 人已抵达俄罗斯。</li>
+<li><strong>OpenAI 演示 GPT-6 Cyber 实时改写漏洞利用</strong>：面对一个已修复的 NGINX HTTP/2 漏洞，写死的利用程序在高负载测试机上次次失败，模型边读内存边调整攻击、次次拿到代码执行。</li>
+<li><strong>谷歌发布音乐模型 Lyria 4</strong>：先规划歌曲结构再生成，可围绕用户自己的录音创作、只改某一段或某一轨，生成最长 5 分钟，Flow Music、Gemini API 与 AI Studio 同步上线。</li>
+<li><strong>Google Flow agent 升级</strong>：一个对话里规划、生成、配乐、剪辑最长 60 秒的多镜头视频，先向 AI Ultra 订阅用户开放早期体验。</li>
+<li><strong>阿里发布世界模型 HappyOyster 1.5</strong>：生成途中可打字改剧情，官方称文本指令约 1 秒响应，连续输出 3 分钟以上 720p 音画视频，官网开放体验。</li>
+<li><strong>Gemini 4 科研案例集中公布</strong>：协助证明三维被动量子存储数学上可能（预印本、未经同行评审），把 AlphaFold 3 在 15 个 CASP17 难题上的平均 TM-score 从 0.66 提到 0.84。</li>
+<li><strong>OpenAI 企业数据：AI 使用差距拉大到 8.1 倍</strong>：11 月头部 10% 企业每位活跃用户的输出 token 是典型企业的 8.1 倍，5 月时为 4.9 倍；Agent 产品占企业输出 token 的 76%。</li>
+<li><strong>Anthropic 经济指数 12 月报告</strong>：AI 暴露度高的行业劳动生产率加速，但失业率与工资尚看不出受 AI 影响；报告谨慎估计 AI 自 2025 年起每年为美国劳动生产率多贡献 0.3 至 1 个百分点。</li>
+</ol>
+<h2>要闻</h2>
+<blockquote>
+<p><strong>Anthropic、OpenAI 与 Meta 联合披露：莫斯科公司用 AI 诱骗外国人赴俄参战</strong></p>
+</blockquote>
+<figure><img src="https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>三家公司 12 月 15 日联合披露，各自在自家服务上发现并处置了同一场欺诈征兵行动：以非战斗岗位、约 1.5 万美元一次性付款和约 2,500 美元月薪为饵，诱骗津巴布韦、刚果（金）、厄瓜多尔等低收入国家的经济弱势求职者。Anthropic 称其 9 月自动系统标记了一个违规账号，追查后发现至少 12 个 Claude 账号、至少 52 人参与，运营方是莫斯科注册的软件公司 Skala Technologies LLC，Anthropic 以高置信度评估它实为征兵前台；据其查阅的记录，一次性付款从未打算足额支付，应征者到俄后本应被编入前线部队。Claude 被用作“后台办公室”：搭建追踪应征者从首次接触到抵俄全程的软件、起草招聘话术、规划掩盖目的地的绕行路线、做工资表与看板，还开发了收集证件并监控位置、通话与短信的 OneClickVisa 安卓应用；它也拒绝了伪造银行流水、复制旅游凭证等若干请求。规模上，Anthropic 称 9 月约 190 人进入流程、至少 61 人办理签证、至少 15 人记录抵达俄罗斯、1 人记录入伍；OpenAI 称这是其见过技术上最复杂的跨平台欺诈行动，涉及 60 多个平台，自 2025 年以来约 70 名自称招募到的人——与 Anthropic 的数字口径不同。Meta 称其早在 2026 年初就开始移除相关活动，网络在 Facebook、Instagram、WhatsApp 与 Threads 上冒充招聘方与签证中介。三家均已封禁相关账号；Skala 回应路透称其为商业软件开发公司、依法经营。</p>
+<p><strong>为什么重要：</strong> 这是三家竞争对手首次联合披露同一起滥用事件，细节具体到人数、金额与工具链。它说明的滥用形态不是生成一段假文案，而是把模型当作一整套业务的后台——单看每条请求都像普通小软件公司的日常工作，拼起来才是征兵流水线，这对按单条内容做审核的防线是直接挑战。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</li>
+<li>https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/</li>
+</ul>
+<blockquote>
+<p><strong>OpenAI 演示 GPT-6 Cyber 边打边改：写死的利用次次失败，模型次次成功</strong></p>
+</blockquote>
+<figure><img src="https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>OpenAI 12 月 15 日发布研究，提出“动态怪机编程”（dynamic weird machine programming）：让模型在攻击运行中根据目标实时状态定制载荷。测试对象是 NGINX HTTP/2 流控漏洞 CVE-2026-123007（F5 已于 11 月 18 日在 1.31.9 与 1.30.7 中修复，影响开启 HTTP/2 的 1.9.5 至 1.31.8 版本，CVSS v4.0 评分 9.2）。漏洞由日本安全公司 Ikotas Labs 用 Codex 发现并分享了可用利用。OpenAI 的写死版利用在高负载 Rocky Linux 测试机上每次运行都中途停止——它撞上一个意外字节，为避免弄崩进程只能中止；换 GPT-6 Cyber 驱动后，模型利用漏洞提供的实时内存读取能力、对照本地 NGINX 源码判断读到的字节、换用另一个可用对象并现场调整载荷，在相同条件下每次都拿到代码执行，且事先不知道目标是 Rocky Linux，还能运行时判断 CPU 是否支持 AVX-512。需要读准范围：这是针对单个已修复漏洞、选定测试环境下的受控演示，OpenAI 未公布运行次数，也未发布利用、模型或测试框架；F5 称尚无可靠技术证据证实该漏洞已被成功在野利用。</p>
+<p><strong>为什么重要：</strong> 漏洞严重性评级长期建立在一个假设上：内存类漏洞很难稳定利用。模型在环、边读边改，把“难利用”变成“可自适应”，这个假设正在失效——还没升级 NGINX 的运维方，等待的理由又少了一个；防御侧则要把 AI 辅助的利用可行性评估纳入漏洞分诊。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://openai.com/index/dynamic-weird-machine-programming/</li>
+</ul>
+<blockquote>
+<p><strong>谷歌发布 Lyria 4：先规划再生成，音乐可以只改一段</strong></p>
+</blockquote>
+<figure><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>谷歌 12 月 15 日发布音乐模型 Lyria 4，定位从“一次性生成一首歌”转向“录音棚里的协作者”：它先规划歌曲结构（主歌、副歌、桥段、BPM、配器与歌词）再生成，产出 45 秒到 5 分钟、48kHz、带人声与歌词的完整歌曲。新增的控制方式包括音频参考——上传自己唱的一段、手机录的吉他 riff、鼓机 loop 甚至哼的旋律，模型围绕它创作并保持歌手与配器一致；分轨与段落编辑——单独隔离或替换某一件乐器、重写某一段或某句歌词而不推倒重来；歌词翻译保留歌手音色、旋律与节奏。可用范围：Google Flow Music 当天上线，Gemini API 与 Google AI Studio 同步开放，Gemini 应用里先向 Google AI Ultra 订阅用户早期预览，企业版经 API 私密预览。每首生成或编辑过的曲目都带不可闻的 SynthID 音频水印。谷歌也承认局限：复杂拍号变化、长篇过渡、部分语言的歌词发音仍是未解问题。</p>
+<p><strong>为什么重要：</strong> 音乐生成的竞争点和视频、图像一样，从“生成得像不像”转向“改得动不动”——能只换鼓轨、只改副歌语言，模型才进得了真实制作流程。Lyria 4 与同日升级的 Flow agent 是同一套打法：把生成工具改造成可迭代编辑的工作台。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</li>
+<li>https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/</li>
+</ul>
+<blockquote>
+<p><strong>Google Flow agent 升级：一个对话做完 60 秒多镜头视频</strong></p>
+</blockquote>
+<figure><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_2784x1566.width-1300.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>谷歌 12 月 15 日推出重新设计的 Google Flow agent，先在桌面网页端向符合条件的 Google AI Ultra 订阅用户开放早期体验，计划 2027 年初扩大范围。新版 agent 能在一个连续对话里处理更长的多步制作：用自然语言描述需求，它规划镜头、生成画面、写旁白并与剪辑点对齐、用 Lyria 混入连续背景音乐，把项目从想法做到成品，最长 60 秒多镜头视频。提供 Standard 与 Deep Thinking 两种模式，后者为更长的多步制作投入更多推理。谷歌强调创意决定仍在用户手里，agent 负责执行链条。</p>
+<p><strong>为什么重要：</strong> 视频工具的形态正在从“抽卡式生成单个镜头”变成“导演式委托一整条片子”：规划、分镜、配音、配乐、剪辑被收进一个 agent。这与可灵 4.5 把单次生成拉长到 45 秒是同一方向的两条路线——一条拼模型单次生成，一条拼 agent 编排。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/</li>
+</ul>
+<blockquote>
+<p><strong>阿里 HappyOyster 1.5：生成途中打字改剧情，1 秒响应</strong></p>
+</blockquote>
+<figure><img src="https://img.alicdn.com/imgextra/i2/O1CN01G37bU61YmlkFDcMdI_!!6000000003102-2-tps-1024-1024.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>阿里巴巴 12 月 15 日发布实时视频生成世界模型 HappyOyster 1.5（“快乐生蚝 1.5”），官网已开放体验，新用户注册及老用户每日首次登录各送 200 积分。1.5 的核心升级有三处：实时文本指令——在原有移动与视角控制之外，用户可在生成途中打字指挥角色行动、编辑场景、改写剧情，官方称指令到画面响应快至 1 秒，角色移动与视角切换等控制约 0.5 秒；长程生成——分辨率提升至 720p，连续生成 3 分钟以上，音画同出，针对长程生成常见的画面闪烁与纹理漂移做了优化；3D 增强型时空记忆——把不同视角观察到的场景结构与物体位置锚定到同一 3D 坐标系，镜头折返或人物重新入镜时布局与身份不易走样。支持文本、图片与语音输入；官方称近期 API 将支持单次最长 10 分钟连续生成。需注意：参数量、基准分数与 API 定价均未公布，延迟与时长数字均为官方口径，尚无独立实测。</p>
+<p><strong>为什么重要：</strong> 世界模型的分水岭不在画质，而在“可交互”：能不能边生成边听指令、转一圈回来场景还对得上。HappyOyster 1.5 把文本导演带进实时探索，与谷歌 Genie 一系正面竞争；它输出的是视频流而非可编辑 3D 工程，离游戏与仿真生产管线还有距离。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.happyoyster.cn/</li>
+<li>https://www.ithome.com/1/042/270.htm</li>
+</ul>
+<h2>技术与洞察</h2>
+<blockquote>
+<p><strong>Gemini 4 科研案例：量子存储证明、AlphaFold 难题与 800 个酶</strong></p>
+</blockquote>
+<figure><img src="https://antigravity.google/og/blog/accelerating-simulation-engines-with-gemini.jpg?v=f68c8e2701" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>Google DeepMind 12 月 15 日集中公布科学家在 Antigravity 平台上使用 Gemini 4 的案例，强调结果分别以形式化证明、上游合并代码、基准与湿实验室验证背书。量子物理：斯坦福物理学家、DeepMind 访问研究员 Patrick Hayden 与 Gemini 协作，找到一族显式三维局域量子模型，能同时抵御热噪声与小缺陷，并用 Lean 4 形式化验证了证明——谷歌称这是首次表明三维被动量子存储在数学上可能；结果以预印本发布，尚未经同行评审，它证明的是数学可能性，不是做出了存储器件。蛋白质结构：在 CASP17 结果公布前，谷歌用自主 Gemini agent 群处理难题——不改 AlphaFold 本身，而是为它构造更好的进化相关序列输入（从未标注数据里挖远亲、剔除无关序列）；在 15 个已公布实验结构的目标上，AlphaFold 3 平均 TM-score 从 0.66 升至 0.84，接近实验精度的目标从 5 个翻倍到 10 个。酶工程：与 Gemini 协作设计并实测了 800 多个酶。开源仿真软件：为 10 个被引最高的仿真引擎中的 9 个提交了加速补丁，代表性工作流耗时最多减少 54%，已有 63 个 PR 合并进 8 个软件包。免费访问试点已有 10,000 多名研究者参与。</p>
+<p><strong>为什么重要：</strong> 这批案例的说服力不在“AI 发现了什么”的口号，而在验证方式：证明过 Lean 检查、补丁被上游维护者合并、酶在实验室里测过。Agent 做科研的可信度最终由这类外部验证决定，而不是演示视频。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://antigravity.google/blog/accelerating-simulation-engines-with-gemini/</li>
+</ul>
+<blockquote>
+<p><strong>OpenAI 企业数据：头部与典型企业的 AI 使用差距拉大到 8.1 倍</strong></p>
+</blockquote>
+<figure><img src="https://images.ctfassets.net/kftzwdyauwt9/662imGXfZhlpR9fu0aaMMX/702fa2d4957aa8b4aa9b895199ed130a/b2b-signals_share_image.png?w=1600&h=900&fit=fill" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>OpenAI 12 月 15 日发布新一期 Enterprise Signals：2026 年 11 月，头部 10% 企业（frontier firms）每位活跃用户生成的输出 token 是典型企业（中间 10%）的 8.1 倍，5 月时为 4.9 倍，半年拉大近三分之二——尽管典型企业的 AI 使用量过去一年也翻了倍。与 2025 年 9 月的典型企业相比，头部企业如今每位用户生成约 20 倍 token。结构变化同样明显：Codex、ChatGPT Work、Dots 等 Agent 产品占企业输出 token 的 76%，5 月时为 38%；头部企业在浏览器/电脑工具（7 倍）、插件（4 倍）、技能（3 倍）、定时任务（2 倍）的常规使用率上全面领先。Agent 产品在每个行业都占输出 token 的一半以上，但职业之间的差距（43 个百分点）是行业之间（21 个百分点）的两倍，说明非技术岗位的扩散空间最大。口径提醒：这是 OpenAI 自家企业客户的用量数据，衡量的是使用强度，不是产出质量或投资回报。</p>
+<p><strong>为什么重要：</strong> 企业 AI 的差距正在从“买没买”变成“用多深”，而拉开差距的恰是 Agent 工具链——电脑操作、插件、技能、定时任务。这与同日 Anthropic 经济指数“生产率先动、就业未动”的图景互为印证：变化先发生在工作方式内部。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://openai.com/signals/enterprise-data/</li>
+</ul>
+<blockquote>
+<p><strong>Anthropic 经济指数：生产率加速，就业与工资尚无可见影响</strong></p>
+</blockquote>
+<figure><img src="https://assets.claude.com/c4d57c1e4b675f80b6dd1f22d5e57aadbfcecf9f.jpg" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>Anthropic 12 月 15 日发布经济指数报告《Undercurrents》。核心发现四条：一，AI 暴露度高的美国行业（信息技术、金融等）劳动生产率加速——暴露度最高四分之一的行业，自 2025 年起年均生产率增速比其他行业快 6 个百分点；ChatGPT 发布以来 AI 暴露行业每小时产出增长逾 20%，低暴露行业仅 3%，但报告明确说 AI 不是唯一原因，这些行业此前就增长更快，综合多方证据后谨慎估计 AI 自 2025 年起每年为美国劳动生产率多贡献 0.3 至 1 个百分点。二，失业率与工资尚看不出受 AI 暴露度影响，高低暴露岗位之间的差异自疫情结束以来保持稳定。三，Claude 用户自报价值上升：4 月与 10 月两次受访者中，高暴露岗位里认为 AI 让生产率提升“很多”或“极大”的比例从 73% 升至 84%；受访者估计 AI 能独立完成其 44% 的工作任务，4 月时为 36%。四，预期在变：美国四年制大学计算机专业入学人数自 2024 年以来下降近 20%，客户访谈中出现减少招聘与岗位任务重组。报告结论：影响已在水面下发生，未来一年检验它扩散到宏观数据的程度。</p>
+<p><strong>为什么重要：</strong> 这是目前少有的、把“AI 提高生产率”与“AI 消灭岗位”放在同一套数据里检验的报告，答案是前者已有迹象、后者在总量上尚无。0.3 至 1 个百分点的谨慎区间也提醒：行业层面的相关性远大于可归因于 AI 的部分，引用时别只摘 20% 那个数字。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.anthropic.com/research/economic-index-december-2026-report</li>
+</ul>
+<hr>
+<p>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。</p>
+<footer>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。<br>由 Muse 每日自动生成 · <a href="index.html">归档首页</a></footer>
+</div>
+</body>
+</html>
