@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 早报 2026-12-17：谷歌 Gemini Titanium 48 小时助研究者报出 100 多个零日漏洞，只对审查过的防御方开放</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif; line-height: 1.75; background: #fafafa; color: #1a1a1a; }
+@media (prefers-color-scheme: dark) { body { background: #121212; color: #e8e8e8; } }
+.wrap { max-width: 780px; margin: 0 auto; padding: 24px 20px 64px; }
+.topbar { max-width: 780px; margin: 0 auto; padding: 16px 20px 0; }
+.topbar a { color: #888; text-decoration: none; font-size: 14px; }
+.topbar a:hover { text-decoration: underline; }
+h1 { font-size: 26px; line-height: 1.4; margin: 12px 0 4px; }
+h2 { font-size: 20px; margin: 36px 0 12px; padding-bottom: 8px; border-bottom: 2px solid #e0e0e0; }
+@media (prefers-color-scheme: dark) { h2 { border-bottom-color: #333; } }
+.meta { color: #888; font-size: 14px; margin-bottom: 8px; }
+blockquote { margin: 20px 0 8px; padding: 12px 16px; border-left: 4px solid #2563eb; background: #eef4ff; border-radius: 0 8px 8px 0; }
+@media (prefers-color-scheme: dark) { blockquote { background: #1a2333; } }
+blockquote p { margin: 0; font-weight: 600; }
+p { margin: 10px 0; }
+ul, ol { padding-left: 24px; }
+li { margin: 6px 0; }
+a { color: #2563eb; }
+figure { margin: 16px 0; }
+figure img { width: 100%; max-height: 420px; object-fit: cover; border-radius: 10px; display: block; background: #e8e8e8; }
+figcaption { font-size: 12px; color: #999; text-align: center; margin-top: 6px; }
+hr { border: none; border-top: 1px solid #e0e0e0; margin: 32px 0; }
+@media (prefers-color-scheme: dark) { hr { border-top-color: #333; } }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #e0e0e0; color: #999; font-size: 13px; }
+@media (prefers-color-scheme: dark) { footer { border-top-color: #333; } }
+.day-list { list-style: none; padding: 0; }
+.day-list li { margin: 0; padding: 16px 4px; border-bottom: 1px solid #e8e8e8; }
+@media (prefers-color-scheme: dark) { .day-list li { border-bottom-color: #2a2a2a; } }
+.day-list a { text-decoration: none; color: inherit; display: block; }
+.day-list a:hover .day-title { color: #2563eb; }
+.day-date { font-size: 13px; color: #999; }
+.day-title { font-size: 17px; font-weight: 600; margin-top: 2px; }
+.hero { margin: 24px 0 8px; }
+.hero p { color: #666; }
+@media (prefers-color-scheme: dark) { .hero p { color: #aaa; } }
+</style>
+</head>
+<body>
+<div class="topbar"><a href="index.html">← 全部早报</a></div>
+<div class="wrap">
+<h1>AI 早报 2026-12-17：谷歌 Gemini Titanium 48 小时助研究者报出 100 多个零日漏洞，只对审查过的防御方开放</h1>
+<p>今日概览 · 7 条</p>
+<h2>3 分钟速览</h2>
+<ol>
+<li><strong>谷歌发布网络安全专用模型 Gemini Titanium</strong>：五组外部研究者试用 48 小时，报出 100 多个关键系统零日漏洞；模型只通过新增的 Fairwind Beacon 层级向审查过的防御方开放，不做通用版。</li>
+<li><strong>Physical Intelligence 发布机器人基座模型 π1</strong>：官方自测的“物理任务时长”接近 7 分钟，八个月前的 π0.7 是 39 秒；这是 50% 任务进度阈值，不是无故障跑满 7 分钟。</li>
+<li><strong>谷歌发布 Gemini Live 1 与全双工 Duplex 1</strong>：Duplex 1 能同时看、听、说，可中途插话纠错；两款模型在 Artificial Analysis 语音对话指数分列第 1 与第 3。</li>
+<li><strong>Meta 发布 Muse Video 2 与 Muse Image 2</strong>：单条视频最长 30 秒带同步音频，可续写、多场景拼接，API 与 Muse 同步开始推送。</li>
+<li><strong>Perplexity 开源 Hydra 1 Flash</strong>：321B MoE、MIT 许可，基于智谱 GLM-5.3-Flash 用多 Agent 强化学习后训练，专做网络研究；四 Agent 协作在自家基准上从 65.5% 升到 80.6%。</li>
+<li><strong>Anthropic 与 Arm 推进 Model Hardware Standard</strong>：让 Agent 用同一接口操作传感器到机器人机群，安全上限由设备本身设定；仍是研究预览，开源在准备中、无日期。</li>
+<li><strong>谷歌与 FTC 达成协议，学校和家长可关掉搜索里的 AI</strong>：未来数月全球 K-12 学校可选无 AI Overviews、无 AI Mode 的搜索版本，Gemini 对学校默认关闭。</li>
+</ol>
+<h2>要闻</h2>
+<blockquote>
+<p><strong>谷歌 Gemini Titanium：48 小时试用报出 100 多个零日，只给审查过的防御方</strong></p>
+</blockquote>
+<figure><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/gemini-titanium-cover.jpg?quality=82&strip=all&w=1600" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>谷歌 12 月 16 日发布 Gemini Titanium，定位为网络安全专用前沿模型，覆盖漏洞发现、利用验证、渗透测试、补丁生成、恶意软件逆向、安全运营与 AI 红队七项能力，明确不计划做成通用 Gemini 模型。最醒目的数字来自早期测试：谷歌把模型交给五名（组）领先的网络安全研究者试用 48 小时，他们在互联网关键系统上发现并报告了 100 多个零日漏洞，全部在走负责任披露流程，尚无公开清单可核。内部测试同样激进：Chrome 安全团队用自动挖洞 Agent CodeMender 驱动 Titanium 扫 Chromium 多进程 C++ 代码库，称其发现的已验证漏洞是同类竞品的 5 倍，包括 140 个此前未知漏洞，补丁质量在 97% 以上案例中优于其他领先模型；Wiz 在授权环境中用它 15 分钟打通一条未授权云访问路径，而此前 370 多个 Agent 小时一无所获。基准上谷歌给出 SEC-bench Pro 92.2%、ExploitBench PLUS 63.5% 等分数，均为自家口径。访问被刻意收窄：只通过 Fairwind 计划新增的 Fairwind Beacon 层级，向经审查的关键基础设施运营方、盟国政府与授权红队/安全研究机构开放，API 定价为每百万输入 token 6 美元、输出 30 美元。</p>
+<p><strong>为什么重要：</strong> 这是继 OpenAI 昨日演示 GPT-6 Cyber 边打边改利用之后，防御侧的对位动作：同等强度的攻击能力被做成专用模型，再用准入审查而不是能力阉割来控制双用途风险。100 多个零日的说法目前只能按谷歌口径理解——披露完成、维护者确认之前，它证明的是“找得快”，不是每个报告都成立。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</li>
+<li>https://9to5google.com/2026/12/16/gemini-titanium/</li>
+</ul>
+<blockquote>
+<p><strong>Physical Intelligence π1：机器人任务时长从 39 秒跳到接近 7 分钟</strong></p>
+</blockquote>
+<figure><img src="https://www.pi.website/images/pi1/architecture/base-0.jpg" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>Physical Intelligence 12 月 16 日发布机器人基座模型 π1。核心指标是借自 METR 软件 Agent 研究的“物理任务时长”：以专家遥操作员完成任务所需时间为标尺，模型还能达到 50% 任务进度的任务长度。π1 接近 7 分钟，八个月前的 π0.7 为 39 秒，π0.5 为 8 秒；同一套任务、同一条件下，GPT-6.2 Astra 为 32 秒、Claude Fable 5.2 为 20 秒。评测用 300 多条程序生成的指令、1 万多条 episode，场景与物体均未用于训练，最长一档（2.5 至 32 分钟）事后核查与训练集无语义相似指令。技术路线与前代不同：机器人动作从预训练起就与图像、视频、语言并列为模态（action-native），架构为 8B 视觉语言骨干加动作/视频生成专家加价值专家，推理分任务层规划与运动层执行两级。演示包括线束焊接、浓缩咖啡调节、杂货拆箱、按新菜谱备菜与衣物归位，最长约 30 分钟，但这类长任务是针对性适配过的（补采了相关技能数据）。权重不开放，合作伙伴经 API beta 早期接入。需读准：50% 进度不是完美完成，评测为公司自测、无独立复现。</p>
+<p><strong>为什么重要：</strong> 机器人领域长期缺一个可比的“能独立干多久”的标尺，π1 把 METR 的时长框架搬到物理世界，且增幅是数量级而非百分比。通用大模型在同场测试中只有 20 至 32 秒，也说明语言理解强不等于手稳——精度误差在长任务里复利式累积，这正是动作原生预训练要解决的问题。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.pi.website/blog/pi1</li>
+<li>https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/</li>
+</ul>
+<blockquote>
+<p><strong>谷歌 Gemini Live Duplex 1：能同时看、听、说，还能中途插话纠错</strong></p>
+</blockquote>
+<figure><img src="https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Live-1-cover.webp?w=1600" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>谷歌 12 月 16 日发布两款实时音视频对话模型，均基于 Gemini 4 Live 升级底座。Gemini Live Duplex 1 是谷歌首款全双工模型：入站音频、实时视频与自身语音织进同一条连续流，说话时仍持续看着摄像头或屏幕；它会用“嗯哼”之类的倾听提示保持在场，也能主动双向打断——在用户思考中途指出错误、在辩论中回嘴、头脑风暴时实时反应，主要针对英语优化，支持 2000 多种声音。Gemini Live 1 则是面向全球规模语音 Agent 的生产引擎，覆盖 70 多种语言、2000 多种声音，多语言任务完成率在 Tau-Bench 3.0 Voice 上从 79.2% 升到 88.0%。Artificial Analysis 语音对话指数上 Duplex 1 登顶第 1、Live 1 第 3；全双工交互基准 Full-Duplex-Bench v1.5 上 Duplex 1 平均 88.4%。谷歌还发布了新基准 LiveAV-Bench，专门测直播视频时打断处理是否还成立。两款模型当天上线 Google AI Studio 与 Live Interactions API，Live 1 同步进入 Gemini 应用移动端；隐式上下文缓存对缓存输入 token 打 95% 折扣。所有语音输出带 SynthID 水印。</p>
+<p><strong>为什么重要：</strong> 语音 AI 的瓶颈一直是轮流说话的对讲机模式：用户插一句，模型就整段停下。全双工把“共享话轮”做进模型本身，配合边说边看，实时协作才从演示变成可用形态；代价是 Duplex 1 目前以英语为主，多语言生产场景仍要靠 Live 1。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</li>
+<li>https://9to5google.com/2026/12/16/gemini-live-duplex-1/</li>
+</ul>
+<blockquote>
+<p><strong>Meta Muse Video 2 与 Image 2：30 秒带声视频，可续写可拼接</strong></p>
+</blockquote>
+<figure><img src="https://www.engadget.com/img/gallery/muse-can-now-create-and-edit-longer-videos/intro-1797464736.jpg" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>Meta 12 月 16 日发布 Muse Video 2 与 Muse Image 2，开始在 Muse 与 Meta Model API 推送，并升级 Instagram、Edits 与 WhatsApp 里的创作功能。Video 2 单条生成最长 30 秒、音频与画面同步；可以把一条片段续写下去、延续运动与光线音频，也可以把单次请求拆成多场景片段再拼成长视频；给图片或视频作参考可保持角色与风格一致。Image 2 主打写实度提升，覆盖人像、产品、海报与插画；编辑视频时可选中某个关键帧用自然语言改那一时刻的画面。API 定价为 Video 2 每秒 0.08 美元（输入输出视频都计）、Image 2 每张 0.01 美元。生成内容带不可见水印 Content Seal。背景是上一代 Muse Video 自 7 月起只在预览、从未正式发布，这次是该系列首次正式出货；Meta 未公布各应用的具体推送节奏与地区范围。</p>
+<p><strong>为什么重要：</strong> 视频生成的竞争点继续从单条时长转向可编辑性：续写、多场景拼接、按时间戳改帧，决定模型能不能进真实创作流程。Meta 的打法是把同一对模型同时塞进自家应用与 API，与谷歌昨日 Flow agent 的编排路线、阿里 HappyOyster 的实时交互路线形成三方对照。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://research.meta.ai/blog/muse-video2-and-image2</li>
+<li>https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/?ref=refetch.io</li>
+</ul>
+<h2>开发生态</h2>
+<blockquote>
+<p><strong>Perplexity 开源 Hydra 1 Flash：321B 研究模型，专为多 Agent 协作训练</strong></p>
+</blockquote>
+<figure><img src="https://huggingface.co/perplexity-ai/hydra-1-flash/resolve/main/assets/wandr_scaling.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>Perplexity 12 月 16 日发布 Hydra 1 Flash，权重以 MIT 许可上架 Hugging Face。它是 321B 参数 MoE（288 个专家每 token 激活 8 个），基于智谱 GLM-5.3-Flash，用大规模异步强化学习后训练，专门做单 Agent 与多 Agent 网络研究：多个 Agent 共享同一套策略权重、各自独立上下文，在 JavaScript 沙箱里搜网页跑代码，经共享留言板异步协调；训练规模约 212B token、12000 个沙箱、1000 张 GB300 跑约 5 天。自家宽深研究基准 WANDR 上，单 Agent 在同等推理强度下比基座高 35 个百分点以上，四 Agent 协作把平均奖励从 65.5% 提到 80.6%，且建模延迟从 97 分钟降到 69.3 分钟，还能零样本扩展到 8 至 16 个 Agent。外部评测方面，Vals AI 的 Legal Research Bench v2 上它是当前第一的开放权重模型（55.77%、每任务 0.09 美元，基座为 47.60%、0.23 美元）。配套的 Rust harness 与 CLI 以 Apache 2.0 开源，权重为 FP8-GPTQ 量化版，可用 vLLM 或 SGLang 本地部署——但 321B 规模意味着需要多卡服务器。</p>
+<p><strong>为什么重要：</strong> 这是“多 Agent 协作”第一次被做成训练目标本身而不是提示词技巧：协调方式不靠人工示范消息格式，靠强化学习自己长出来。基座用的是智谱开放权重、成品再以 MIT 许可放回社区，这条开放生态的接力链本身也值得注意；自家基准的分数则需等独立复现。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://huggingface.co/perplexity-ai/hydra-1-flash</li>
+</ul>
+<blockquote>
+<p><strong>Anthropic 与 Arm 推进 Model Hardware Standard：给 Agent 一套操作物理设备的通用接口</strong></p>
+</blockquote>
+<figure><img src="https://www.rdworldonline.com/wp-content/uploads/2026/12/03_leica_claude_tracking_ui_07m28s-1024x768.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>Anthropic 12 月 16 日宣布，Arm 是其 Model Hardware Standard（MHS）的领先共同开发者，双方与 HHMI Janelia 过去一年把这套“让 AI Agent 安全操作物理设备”的规范从单台仪器扩展到网络机群。MHS 仍处研究预览：Agent 用单一接口控制不同设备，每台设备的安全上限由设备本身设定；Arm 补上了网络功能，授权 Agent 可在工厂里跨厂商发现并协调机器人与摄像头，规范也能跑在温度传感器芯片这种内存功耗受限的硬件上、无需中继电脑。已点名的参与方包括：英飞凌在让自家芯片兼容 MHS，恩智浦在探索把 MHS 嵌入给设备厂商的 AI 软件，Universal Robots 已用它让 Agent 在各机器人自身安全限内编程协作臂，AWS 正在给开源 Agent 工具包 Strands Agents 加 MHS 支持，甲骨文在探索云端 Agent 协调数据中心与自动化实验室的机器人。三方正在准备把规范开源，但未给日期；据 Anthropic 向媒体的说法，自 8 月预览以来申请参与的组织数是预期的 46 倍。</p>
+<p><strong>为什么重要：</strong> MCP 解决了 Agent 连接软件与数据的通用接口问题，MHS 想对物理设备做同一件事。关键设计是安全边界放在设备侧而非 Agent 侧——Agent 再聪明也越不过机器自己的限位，这比在提示词里写“请小心”可靠得多。成败取决于开源后硬件厂商的实际采纳，现在还只是预览与点名阶段。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.anthropic.com/news/model-hardware-standard-arm</li>
+<li>https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/</li>
+</ul>
+<h2>行业动态</h2>
+<blockquote>
+<p><strong>谷歌与 FTC 达成协议：学校和家长将可关掉搜索里的 AI</strong></p>
+</blockquote>
+<figure><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Experience_Keyword_Hero.width-1200.format-webp.webp" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>谷歌 12 月 16 日宣布，在与美国联邦贸易委员会（FTC）达成协议后，未来数月全球 K-12 学校管理员可选择一种不带 AI Overviews、AI Mode 与 Lens 的搜索版本，只保留网页、图片、视频、新闻与图书标签；家长在家也可通过 Family Link 为孩子账号做同样设置。Gemini 对学校默认关闭，学校与家长对 Gemini 与搜索的使用保留控制与通知。谷歌同时试点 Search 里的 Guided Learning（分步引导解题），但强调是否启用由学校按年级等分组决定。据 NPR 与 TechCrunch 报道，FTC 指控谷歌未经家长同意把 Gemini 推给 13 岁以下儿童、违反儿童在线隐私保护规则（COPPA），协议含 10 亿美元罚金，为该法下迄今最大和解；谷歌上月还曾表示学生用搜索必须连带接受 AI，此次等于推翻该立场。协议尚待法院批准，控制功能的具体上线时间只给了“未来数月”。</p>
+<p><strong>为什么重要：</strong> 这是监管第一次迫使大厂把 AI 功能做成可关闭的选项，而不是搜索的默认组成部分。先例的意义大于罚金本身：学校与家长获得选择权后，“AI 与搜索不可分割”的产品论据在其他场景也会被援引挑战。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://blog.google/products-and-platforms/products/education/ai-products-controls/</li>
+<li>https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/</li>
+</ul>
+<hr>
+<p>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。</p>
+<footer>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。<br>由 Muse 每日自动生成 · <a href="index.html">归档首页</a></footer>
+</div>
+</body>
+</html>
