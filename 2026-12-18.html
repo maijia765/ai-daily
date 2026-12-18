@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 早报 2026-12-18：Mistral 5 开放权重发布，Nano 单卡可跑、Flash 对标 DeepSeek 与 Qwen</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif; line-height: 1.75; background: #fafafa; color: #1a1a1a; }
+@media (prefers-color-scheme: dark) { body { background: #121212; color: #e8e8e8; } }
+.wrap { max-width: 780px; margin: 0 auto; padding: 24px 20px 64px; }
+.topbar { max-width: 780px; margin: 0 auto; padding: 16px 20px 0; }
+.topbar a { color: #888; text-decoration: none; font-size: 14px; }
+.topbar a:hover { text-decoration: underline; }
+h1 { font-size: 26px; line-height: 1.4; margin: 12px 0 4px; }
+h2 { font-size: 20px; margin: 36px 0 12px; padding-bottom: 8px; border-bottom: 2px solid #e0e0e0; }
+@media (prefers-color-scheme: dark) { h2 { border-bottom-color: #333; } }
+.meta { color: #888; font-size: 14px; margin-bottom: 8px; }
+blockquote { margin: 20px 0 8px; padding: 12px 16px; border-left: 4px solid #2563eb; background: #eef4ff; border-radius: 0 8px 8px 0; }
+@media (prefers-color-scheme: dark) { blockquote { background: #1a2333; } }
+blockquote p { margin: 0; font-weight: 600; }
+p { margin: 10px 0; }
+ul, ol { padding-left: 24px; }
+li { margin: 6px 0; }
+a { color: #2563eb; }
+figure { margin: 16px 0; }
+figure img { width: 100%; max-height: 420px; object-fit: cover; border-radius: 10px; display: block; background: #e8e8e8; }
+figcaption { font-size: 12px; color: #999; text-align: center; margin-top: 6px; }
+hr { border: none; border-top: 1px solid #e0e0e0; margin: 32px 0; }
+@media (prefers-color-scheme: dark) { hr { border-top-color: #333; } }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #e0e0e0; color: #999; font-size: 13px; }
+@media (prefers-color-scheme: dark) { footer { border-top-color: #333; } }
+.day-list { list-style: none; padding: 0; }
+.day-list li { margin: 0; padding: 16px 4px; border-bottom: 1px solid #e8e8e8; }
+@media (prefers-color-scheme: dark) { .day-list li { border-bottom-color: #2a2a2a; } }
+.day-list a { text-decoration: none; color: inherit; display: block; }
+.day-list a:hover .day-title { color: #2563eb; }
+.day-date { font-size: 13px; color: #999; }
+.day-title { font-size: 17px; font-weight: 600; margin-top: 2px; }
+.hero { margin: 24px 0 8px; }
+.hero p { color: #666; }
+@media (prefers-color-scheme: dark) { .hero p { color: #aaa; } }
+</style>
+</head>
+<body>
+<div class="topbar"><a href="index.html">← 全部早报</a></div>
+<div class="wrap">
+<h1>AI 早报 2026-12-18：Mistral 5 开放权重发布，Nano 单卡可跑、Flash 对标 DeepSeek 与 Qwen</h1>
+<p>今日概览 · 6 条</p>
+<h2>3 分钟速览</h2>
+<ol>
+<li><strong>Mistral 发布 Mistral 5 Nano 与 Flash 预览版开放权重</strong>：Nano 95B 总参、约 7B 激活，单张 Hopper GPU 可跑；Flash 422B、24B 激活，Artificial Analysis 智能指数 40.4，与英伟达 Nemotron 联合预训练。</li>
+<li><strong>美国四州起诉要求暂停“高风险 AI”训练与发布</strong>：罗得岛、肯塔基、新墨西哥、新罕布什尔四州总检察长把 OpenAI、Anthropic、Google、Meta、SpaceX 及阿里、DeepSeek、月之暗面、Z.ai 等告上联邦法院，不索赔、只求独立监督与禁令；前研究员宣誓声明指两家实验室为赶发布放宽安全标准，均属未庭审指控。</li>
+<li><strong>Claude 语音模式从聊天升级为派活</strong>：可口头下令做演示、写文档、改表格，用户继续说话它继续干；新增 60 种语言听写、Quick Write 口头起草邮件，语音对话支持 50 种语言。</li>
+<li><strong>腾讯混元 Hy Image 3.5 正式版发布</strong>：最高 2K、最多 5 张参考图，新增透明图直出、组图生成与视觉指代；腾讯云 API 2K 每张 0.20 元，只按输出收费。</li>
+<li><strong>谷歌发布 EmbeddingGemma for Biomedicine</strong>：开放的生物医学嵌入模型把医学影像、临床文本与单细胞数据映射进同一 768 维空间，文本版 2.7 亿参数，可在医院内网离线运行。</li>
+<li><strong>ElevenLabs 发布首个唇形同步模型 Eleven Lipsync</strong>：给视频加新音轨，只改正在说话者的口型、旁听者表情不动；已上线 ElevenAPI、ElevenCreative 与托管 MCP，发布时未公布价格。</li>
+</ol>
+<h2>要闻</h2>
+<blockquote>
+<p><strong>Mistral 5 Nano 与 Flash：开放权重把前沿智能压进单卡与小集群</strong></p>
+</blockquote>
+<figure><img src="https://mistral.ai/_astro/can-our-models-land-our-own-prs%201-1_Z1BsNcn.webp?dpl=6b2456e57eadbd7ed4e5ee07" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>Mistral 12 月 17 日发布 Mistral 5 家族预览版，代号 NemoChonks，含 Nano 与 Flash 两款开放权重 MoE 模型，与英伟达及 Nemotron Coalition 在 DSX AI Factory 平台上联合预训练、由 Mistral 后训练。Nano 总参数 95B、激活约 7B，Mistral 称其智能约为平均前沿模型的十分之一体积，可在单张英伟达 Hopper GPU（H100/H200）上运行；Flash 总参数 422B、激活 24B，Artificial Analysis 智能指数 40.4，两款模型占开放权重前五中的两席（Nano 约 36 分）。Mistral 称 Flash 性能与 DeepSeek、GLM、Qwen 最新模型相当而体积明显更小，自家 200 个真实 PR 任务上 Flash 解决率 77%，Nano 甚至超过自家 Mistral Large 4 且快 15 倍以上——这些内部评测未经独立复现。两款均为文本加图像输入、约 100 万 token 上下文，权重上架 Hugging Face，API 与 OpenRouter、Mistral Vibe 付费用户同步可用；预览定价 Flash 每百万输入 token 0.21 美元、输出 0.60 美元，Nano 为其一半。许可为修改版 MIT 的 Mistral Ecosystem Open-Weight 5：一般免费，模型托管商与大公司需另签协议。</p>
+<p><strong>为什么重要：</strong> 开放权重的竞争轴正在从“参数够大”转向“每瓦、每美元的智能”：单卡可跑的前沿级模型让企业能把数据留在自有基础设施里，这正是 Mistral 主打的主权 AI 卖点。需读准两点——这是预览版、分数多为公司与榜单口径；且许可对托管与大营收用户收紧，不是无条件 MIT。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://mistral.ai/news/mistral-5/</li>
+</ul>
+<blockquote>
+<p><strong>美国四州起诉九家 AI 开发商：不索赔，只求法院叫停“高风险 AI”</strong></p>
+</blockquote>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Exterior%2C_Federal_Building_and_U.S._Courthouse%2C_Providence%2C_Rhode_Island_LCCN2010718932.tif/lossy-page1-330px-Exterior%2C_Federal_Building_and_U.S._Courthouse%2C_Providence%2C_Rhode_Island_LCCN2010718932.tif.jpg" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>罗得岛、肯塔基、新墨西哥、新罕布什尔四州总检察长 12 月 16 日在罗得岛联邦地区法院起诉，被告包括 OpenAI、Anthropic、Google、Meta、SpaceX，以及中国的阿里巴巴、DeepSeek、月之暗面与 Z.ai，共 16 个法律实体。诉状 111 页，不要求金钱赔偿，针对的是能造成“大规模危害”的高风险 AI，不含常用商业聊天工具；四州同时申请初步禁令，要求在独立第三方核实安全之前，暂停美国被告训练与发布前沿模型，并要求公司出资的独立监督者可接触系统与数据、公开报告安全事件与险些发生的事故、至少 10% 算力用于安全研究、不得用保密协议封堵举报人，也不得在未证明安全时用 AI 替代人类开发下一代模型。12 月 17 日 TechCrunch 披露随案提交的前研究员宣誓声明：前 Anthropic 研究员 Mrinank Sharma 指公司在 2025 年 5 月 Claude Opus 4 发布前约八天放宽了防权重窃取的安全要求；前 OpenAI 员工 Jasmine Wang 与 Tomek Korbak 指发布团队给自己的安全案例签字、安全研究员被要求把失准证据往正面写。Anthropic 回应称认同强监管与独立评估、但不同意诉状指控；OpenAI 称已提议联邦监管并曾两次暂停训练。以上均为诉讼指控，未经庭审认定，法院尚未裁决，被告对禁令动议的答复期限为 12 月 30 日。</p>
+<p><strong>为什么重要：</strong> 这是州政府第一次试图用普通法上的“异常危险活动”、公共妨害与过失等旧法理，给前沿模型训练套上法院监督，而不是等国会立法。哪怕禁令只获部分支持，模型发布也会从公司自律变成第三方核实的前置条件；宣誓声明则把争论从抽象风险拉到具体流程——谁签字、谁能叫停、承诺能不能在发布前改。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.usatoday.com/story/tech/2026/12/16/attorneys-general-sue-ai-companies/93259977007/</li>
+<li>https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3</li>
+</ul>
+<blockquote>
+<p><strong>Claude 语音模式能派活了：边说话边让它做演示、改表格</strong></p>
+</blockquote>
+<figure><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Claude_AI_logo.svg/330px-Claude_AI_logo.svg.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>Anthropic 12 月 17 日升级 Claude 语音能力。据 TechCrunch 报道，此前以对话为主的语音模式现在可直接下达任务——做演示文稿、写文档、更新电子表格——用户可继续说话，Claude 在后台执行。配套新增三项功能：Claude 应用内听写，支持 60 种语言，覆盖 Free、Pro、Max 与 Ultra 计划；Quick Write 用一句话指令起草邮件回复（如“告诉他周四可以，但能不能改到 2 点”），再选中文本改语气或缩短；Live Translate 在 Android 与 iOS 上以 beta 形式向 Pro、Max、Ultra 用户开放，支持面对面双向翻译。语音对话本身支持 50 种语言，语音派活限 Pro、Max、Ultra 与 Team 计划。Anthropic 称该功能不截屏、需要看屏幕文字时会先征求许可（可对单个应用或网站长期授权），不存储音频、数据不用于训练模型。</p>
+<p><strong>为什么重要：</strong> 语音助手的竞争点一周内从“聊得像人”切到“能不能干活”：谷歌刚发全双工 Duplex 1，Anthropic 的回答是把语音接上任务执行与听写入口，直接进入 Wispr Flow 等听写工具的地盘。权限设计是关键变量——不截屏、逐应用授权若属实，比常开屏幕感知更容易被企业接受。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/</li>
+</ul>
+<h2>开发生态</h2>
+<blockquote>
+<p><strong>腾讯混元 Hy Image 3.5 正式版：透明图、组图、圈哪改哪，2K 一张两毛</strong></p>
+</blockquote>
+<figure><img src="https://img.ithome.com/newsuploadfiles/2026/12/eac2c6e7-53f5-4096-acee-d7799721ab4e.png?x-bce-process=image/format,f_auto" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>腾讯混元 12 月 17 日上午发布专业图像生成模型 Hy Image 3.5 正式版（9 月为 preview 版）。模型支持文生图与图生图，单次最多上传 5 张参考图，最高输出 2K 分辨率，支持基于历史上下文的连续创作与编辑；新增三项能力：透明生成可直出带 Alpha 通道的透明背景素材或抠图，组图生成一次输出风格统一、主体一致的一组画面，视觉指代可用框选、涂抹、箭头直接圈定要改的范围。腾讯称内部数百名设计师盲测显示综合能力较 preview 版提升超过 30%，图生图多轮一致性提升近 50%；官方自评为国内第一梯队、大幅领先 Kling Image 4.0、与 Seedream 5.5 整体持平、与 GPT-Image-2.6 仍有差距——均为公司口径，未经第三方复现。模型已上线元宝、WorkBuddy、Miora、腾讯妙思、ima 等应用，API 同步上线腾讯云 TokenHub、媒体处理 MPS 与云点播 VOD；腾讯云 API 2K 图像每张 0.20 元，只对输出图片收费。</p>
+<p><strong>为什么重要：</strong> 图像模型的竞争正在从“画得好看”转向“进得了设计流水线”：透明素材、成组出图、指哪改哪，都是电商与营销团队每天耗工时的环节。两毛一张的定价把批量生成变体的成本压到可忽略，真正的门槛将变成多轮编辑时主体与品牌元素稳不稳。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.ithome.com/1/043/296.htm</li>
+</ul>
+<blockquote>
+<p><strong>谷歌 EmbeddingGemma for Biomedicine：医学影像、病历与单细胞数据进同一检索空间</strong></p>
+</blockquote>
+<figure><img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EmbeddingGemma_BioMed_Blog-Table.width-1200.format-webp.webp" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>谷歌 12 月 17 日发布 EmbeddingGemma for Biomedicine，一款面向健康 AI 开发者的开放多模态嵌入模型，基于 Gemma 4 架构，把胸片、乳腺影像、病理切片等医学图像、临床笔记与报告、以及单细胞基因表达谱映射进同一 768 维向量空间，用于私有化搜索、分类、聚类与检索增强生成。模型模块化加载：纯文本编码器 2.7 亿参数，文本加图像 4.4 亿参数，统一检查点 7.4 亿参数；上下文 8192 token，可一次嵌入完整放射报告或四视图乳腺筛查影像。权重内存文本版约 550MB、图文版约 880MB，压缩的端侧版本 200MB 起，可在医院内网、工作站甚至手机上离线运行，患者数据不必离开机构。谷歌称其在模型卡 33 项主要生物医学基准中 32 项超过基线，在 27 项影像与临床文本任务中 26 项超过体积近两倍的 MedSigLIP；与 MedGemma 2 配对时，合成纵向病历问答准确率达 95.0%。权重已上架 Hugging Face、Kaggle 与 Gemini 平台，采用 HAI-DEF 使用条款而非标准开源许可；谷歌明确其输出未经开发者自行验证不得用于诊断与治疗决策。</p>
+<p><strong>为什么重要：</strong> 医疗 AI 的真瓶颈不是生成，而是隐私约束下能不能把散落在影像、文本与组学里的数据互相找出来。把嵌入层做小、做开放、能离线跑，等于给医院一套不用把病历送上云的检索地基；但基准与合成病历成绩都是谷歌自测，临床可用性仍需各机构自己验证。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</li>
+</ul>
+<blockquote>
+<p><strong>ElevenLabs Eleven Lipsync：配音之后，嘴也对上了</strong></p>
+</blockquote>
+<figure><img src="https://i0.wp.com/aiholics.com/wp-content/uploads/2026/12/elevenlabs-eleven-lipsync-dubbed-video-2.jpg?resize=1024%2C576&ssl=1" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>ElevenLabs 12 月 17 日发布其首个唇形同步模型 Eleven Lipsync。输入为源视频加一条新音轨，输出视频中每位正在说话者的口型与新音频匹配；模型被训练为只改说话者，双人镜头或反应镜头里的旁听者保持原表情。硬约束是时长：每位说话者的新台词须保持原长度，模型改嘴、不改视频节奏。产品已上线 ElevenAPI、ElevenCreative 与 ElevenLabs 托管 MCP，可被 Agent 当工具调用；与本周早些时候发布的 Eleven Dubbing v2.5（覆盖 90 多种语言）配对，构成从翻译配音到口型的一条本地化流水线。发布公告未公布价格、最大时长、分辨率与基准成绩，旁听者不动等说法尚无独立验证，公告也未提同意核查与来源标注。</p>
+<p><strong>为什么重要：</strong> AI 配音此前最大的破绽就是嘴对不上；ElevenLabs 把音频层与视频层收进同一个 API，品牌一条广告跑遍各语言市场在技术上成立了。剩下的变量全在商业与合规：唇同步若按分钟计价可能比配音本身更贵，而改动真人“说了什么”的工具，同意与标注条款缺位会卡住企业客户。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://elevenlabs.io/blog/eleven-lipsync</li>
+</ul>
+<hr>
+<p>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。</p>
+<footer>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。<br>由 Muse 每日自动生成 · <a href="index.html">归档首页</a></footer>
+</div>
+</body>
+</html>
