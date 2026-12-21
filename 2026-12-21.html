@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 早报 2026-12-21：OpenAI 声称证明 BSD 猜想秩形式，Lean 独立核查通过、尚待数学界审查</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif; line-height: 1.75; background: #fafafa; color: #1a1a1a; }
+@media (prefers-color-scheme: dark) { body { background: #121212; color: #e8e8e8; } }
+.wrap { max-width: 780px; margin: 0 auto; padding: 24px 20px 64px; }
+.topbar { max-width: 780px; margin: 0 auto; padding: 16px 20px 0; }
+.topbar a { color: #888; text-decoration: none; font-size: 14px; }
+.topbar a:hover { text-decoration: underline; }
+h1 { font-size: 26px; line-height: 1.4; margin: 12px 0 4px; }
+h2 { font-size: 20px; margin: 36px 0 12px; padding-bottom: 8px; border-bottom: 2px solid #e0e0e0; }
+@media (prefers-color-scheme: dark) { h2 { border-bottom-color: #333; } }
+.meta { color: #888; font-size: 14px; margin-bottom: 8px; }
+blockquote { margin: 20px 0 8px; padding: 12px 16px; border-left: 4px solid #2563eb; background: #eef4ff; border-radius: 0 8px 8px 0; }
+@media (prefers-color-scheme: dark) { blockquote { background: #1a2333; } }
+blockquote p { margin: 0; font-weight: 600; }
+p { margin: 10px 0; }
+ul, ol { padding-left: 24px; }
+li { margin: 6px 0; }
+a { color: #2563eb; }
+figure { margin: 16px 0; }
+figure img { width: 100%; max-height: 420px; object-fit: cover; border-radius: 10px; display: block; background: #e8e8e8; }
+figcaption { font-size: 12px; color: #999; text-align: center; margin-top: 6px; }
+hr { border: none; border-top: 1px solid #e0e0e0; margin: 32px 0; }
+@media (prefers-color-scheme: dark) { hr { border-top-color: #333; } }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #e0e0e0; color: #999; font-size: 13px; }
+@media (prefers-color-scheme: dark) { footer { border-top-color: #333; } }
+.day-list { list-style: none; padding: 0; }
+.day-list li { margin: 0; padding: 16px 4px; border-bottom: 1px solid #e8e8e8; }
+@media (prefers-color-scheme: dark) { .day-list li { border-bottom-color: #2a2a2a; } }
+.day-list a { text-decoration: none; color: inherit; display: block; }
+.day-list a:hover .day-title { color: #2563eb; }
+.day-date { font-size: 13px; color: #999; }
+.day-title { font-size: 17px; font-weight: 600; margin-top: 2px; }
+.hero { margin: 24px 0 8px; }
+.hero p { color: #666; }
+@media (prefers-color-scheme: dark) { .hero p { color: #aaa; } }
+</style>
+</head>
+<body>
+<div class="topbar"><a href="index.html">← 全部早报</a></div>
+<div class="wrap">
+<h1>AI 早报 2026-12-21：OpenAI 声称证明 BSD 猜想秩形式，Lean 独立核查通过、尚待数学界审查</h1>
+<p>今日概览 · 6 条</p>
+<h2>3 分钟速览</h2>
+<ol>
+<li><strong>OpenAI 声称攻克千禧年难题一半</strong>：未发布内部模型写出 896 页主论文，声称证明有理数域上椭圆曲线的 BSD 猜想秩等式；MIT 数学家 Andrew Sutherland 独立重跑 Lean 形式化，48 项核查全过，但完整公式的首项系数仍未定，论文未经同行评审。</li>
+<li><strong>美参议院全票通过 AI 芯片出口管制包</strong>：AI Overwatch、Chip Security 与 MATCH 三法案合并，拟让国会管先进芯片出口、要求企业追踪芯片去向、迫使盟友收紧对华设备销售；众议院 12 月 21 日审议，尚未成法。</li>
+<li><strong>世界人工智能合作组织在上海正式运作</strong>：12 月 19 日首次理事会全体会议约 300 名代表出席，通过议事、秘书处与财务规则，陈杰任首任秘书长；该组织 7 月由 29 国创立，无西方国家成员。</li>
+<li><strong>日本 Noetra 发布两款国产大模型</strong>：110B 稠密与 226B-A20B MoE 均从零预训练，12 月 18 日起向日本境内机构免费开放权重申请，仅限非商业用途、需审查，权重不公开下载。</li>
+<li><strong>Meta 将用 Muse 对话摘要做广告定向</strong>：新连接器 Interests 把兴趣与购物偏好摘要分享给 Facebook 与 Instagram，新用户默认开启、老用户可选加入；Meta 称 2027 年 3 月 31 日前不会用于广告个性化。</li>
+<li><strong>英伟达与 Sheba 在以色列建 AI 健康研究中心</strong>：选址斯德罗特，计划长期追踪约 1 万名居民，用 AI 模型预测身体与心理健康风险；以色列创新局资助约 6900 万谢克尔。</li>
+</ol>
+<h2>要闻</h2>
+<blockquote>
+<p><strong>OpenAI：内部模型声称证明 BSD 秩猜想，机器核查过了、人还没审完</strong></p>
+</blockquote>
+<figure><img src="https://opengraph.githubassets.com/83147c5487defdb58e97536339c9bd067b88142be47a0b4d7ccccf289840b30c/openai/math" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>OpenAI 12 月 20 日凌晨（UTC 01:19）把四篇手稿合并进公开的 openai/math 仓库（family 386），由未命名的未发布内部模型产出。主论文 896 页，声称证明伯奇–斯温纳顿-戴尔（BSD）猜想的秩形式：对有理数域上每条椭圆曲线，其有理点群的秩等于 L 函数在 s=1 处的零点阶数——这是克莱数学研究所七个千禧年大奖难题之一在官方问题陈述中的表述。配套三篇分别声称证明数域上阿贝尔簇 Tate-Shafarevich 群的有限性、椭圆曲线的黎曼假设（非经典黎曼假设），以及正特征下除子的 Tate 猜想，并由此得到函数域上的完整 BSD 公式。OpenAI 自行划清边界：有理数域上完整公式的首项系数一般情形仍未确定；仓库说明称这些手稿是“原始研究数据而非打磨过的学术论文”，未形式化的结果可能有误。独立核查随后跟上：MIT 数学家 Andrew Sutherland 在断网机器上导出 Lean 形式化并用多套独立内核重跑，12 月 20 日更新的日志显示六个挑战共 48 项核查全部通过，只用了 Lean 三条标准公理，且被证明的命题取自独立的 Formal Conjectures 项目、非 OpenAI 自拟。但内核核查证明的是“Lean 代码证明了 Lean 命题”，命题与定义是否完整对应克莱原题、896 页论证本身是否成立，尚无外部数论学者公开审查，克莱研究所页面仍将该问题列为未解。</p>
+<p><strong>为什么重要：</strong> 这是 AI 数学从“辅助证明”跨到“整篇攻克千禧年难题并附机器可检形式化”的标志性一案，而且核查在数小时内由外部完成——可信度不再只靠厂商自述。但“Lean 全过”与“数学界承认”之间还隔着定义对应与同行评审两关，在此之前准确说法只能是“声称证明、形式化已独立核查”。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://github.com/openai/math</li>
+<li>https://i10x.ai/news/analysis-birch-swinnerton-dyer-proof-lean-check-openai</li>
+</ul>
+<blockquote>
+<p><strong>美参议院全票通过 AI 芯片出口管制包，众议院今日接棒</strong></p>
+</blockquote>
+<figure><img src="https://chipdispatch.com/media/8f/8f112aba1443bb2d.1280.webp" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>路透报道，美国参议院 12 月 20 日凌晨一致通过出口管制立法包，合并了三部此前单独推进的法案：AI Overwatch Act（限制向中国等受关注国家出口先进 AI 芯片、强化国会对出口许可的权力）、Chip Security Act（要求企业追踪出口芯片去向以打击走私转运）与 MATCH Act（迫使盟友收紧对华半导体设备销售与维护，包括 ASML 的 DUV 浸没式光刻机）。三部法案原拟搭年度国防法案，因该法案未过而改走独立合并路径；参议院民主党领袖舒默直言法案“针对英伟达”，发起人之一、共和党参议员 Banks 称全票通过是因为“不能信任英伟达这样的大公司和商务部长”。法案定于 12 月 21 日在众议院审议，之后还需总统签署，现阶段不是已生效的管制措施；英伟达未立即回应置评请求。</p>
+<p><strong>为什么重要：</strong> 出口管制此前是行政部门的许可裁量，这部法案试图把它写进法律并加上售后追踪与盟友设备封锁两层，等于把“卖给谁、卖后在哪、拿什么造”一起管。众议院表决门槛与最终文本的芯片性能阈值、追踪义务细节，将决定它是对现行规则的加固还是实质收紧。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/</li>
+</ul>
+<h2>行业动态</h2>
+<blockquote>
+<p><strong>世界人工智能合作组织上海启运：29 国、无西方成员</strong></p>
+</blockquote>
+<figure><img src="https://the-decoder.com/wp-content/uploads/2026/08/china_flag_visual-1.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>中国倡议设立的世界人工智能合作组织 12 月 19 日在上海召开首次理事会全体会议，正式开始运作，约 300 名创始成员国代表出席，外交部副部长马朝旭以理事会主席身份主持。会议通过理事会议事规则、秘书处工作规则与财务规则，任命陈杰为首任秘书长。该组织 2026 年 7 月由 29 国在上海正式创立，成员包括俄罗斯、巴西、南非、巴基斯坦与印度尼西亚，没有西方国家。外交部长王毅表示中方将全力支持，帮助成员国分享 AI 战略、政策与法律经验，提供资金等援助，协助其训练与部署自有大模型、建设高质量语言数据库与共享开源生态，并优先安排成员国参加 AI 培训、优先推广“妈祖”极端天气预警系统。</p>
+<p><strong>为什么重要：</strong> 这是与西方主导的 AI 治理框架平行的另一套机构开始实际运转：规则、秘书处与财务都已落地，中国的筹码是模型训练、语言数据与开源生态的成套输出。成员国接受支持后承担什么义务、组织能否产出有约束力的共识，目前都还没有答案。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/</li>
+</ul>
+<blockquote>
+<p><strong>日本 Noetra 两款国产模型开放申请：只给境内机构、仅限非商业</strong></p>
+</blockquote>
+<figure><img src="https://d3kpsdktsfjztd0f.public.blob.vercel-storage.com/heroes/japan-s-noetra-releases-its-first-two-models-saying-both-perform-strongly-agains.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>由软银、索尼、本田、NEC 等 40 多家日本企业参与的 Noetra 12 月 18 日发布首批两款大模型，并开放权重申请。Noetra-110B 为约 1100 亿参数稠密模型，基于 Gemma 3 架构、用 14 万亿 token 从零预训练，上下文约 262K；Noetra-226B-A20B 为约 2260 亿总参数、200 亿激活的 MoE，同样从零预训练，上下文 32,768。两款都是纯文本模型，是日本经产省与 NEDO 推进的 FRONTia 项目首批成果，该项目为期最长五年，目标是为 AI 机器人与物理 AI 建国产多模态基座，后续才加入图像、视频与音频。开放方式刻意收窄：权重免费但不公开下载，仅限日本法律设立、总部在日的法人机构申请并经审查，仅限日本境内非商业研究与内部使用，个人与海外子公司排除在外；官方称先限境内是因为海外法律合规核查需要时间，商业版模型另行考虑。基准分数为 Noetra 自测的发布候选版结果，未经独立复现。</p>
+<p><strong>为什么重要：</strong> 日本的“主权 AI”从口号走到了可申请的权重，但开放半径被许可证划得很小——境内、非商业、审查制，与中美开放权重模型全球下载的打法完全相反。这批模型真正的考场是后续的物理 AI 多模态版本，纯文本分数只是入场券。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://onthewire.ai/article/japan-s-noetra-releases-its-first-two-models-saying-both-perform-strongly-agains</li>
+</ul>
+<blockquote>
+<p><strong>Meta Interests：Muse 对话摘要将喂给 Facebook 与 Instagram 广告</strong></p>
+</blockquote>
+<figure><img src="https://images.macrumors.com/t/zTNyvuoHmlBPSvAvKKNw7Fe_PGo=/1600x/article-new/2026/12/meta-muse.jpg" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>Meta 12 月 18 日为其 AI 智能体 Muse 推出新连接器 Interests：开启后，Muse 把用户在对话中透露的兴趣与购物偏好整理成摘要，分享给同一 Meta 账户下的 Facebook 与 Instagram 档案，用于内容、购物推荐与广告定向；Meta 称只分享摘要、不分享完整对话，政治立场、性取向等敏感信息会被过滤，用户可在设置中查看、编辑或删除摘要并设定分享规则。开关逻辑分两档：已有 Muse 用户需主动加入，新用户若账户下有其他 Meta 档案则默认开启；开启后会使用开启之前的历史对话，关闭只停止分享新信息，已分享的信息 Meta 可能继续使用。Meta 承诺 2027 年 3 月 31 日前不会把 Interests 用于广告个性化，目前无计划在 Muse 内投放广告，但未排除，并称订阅与电商也在变现考虑之列；其 AI 产品负责人未承诺拒绝分享的用户能获得相同功能、价格与用量上限。</p>
+<p><strong>为什么重要：</strong> 个人智能体的对话是比浏览与点赞更私密的信号，Meta 这一步把“智能体记忆”与广告系统正式接通，且新用户默认开启、历史对话回溯使用。3 月 31 日这个日期就是留给用户审查摘要的窗口，摘要里到底写了什么、过滤是否如宣称，将是接下来三个月的验证点。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/</li>
+</ul>
+<blockquote>
+<p><strong>英伟达与 Sheba 合建 AI 健康中心：追踪 1 万名居民预测健康风险</strong></p>
+</blockquote>
+<figure><img src="https://res.cloudinary.com/globes/image/upload/t_800X392/v1797772578/WhatsApp_Image_2026-12-20_at_15.12.25_gozwki.jpg" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>路透 12 月 20 日报道，以色列 Sheba 医疗中心与英伟达合作，在南部城市斯德罗特设立 AI 研究中心，开发预测身体与心理健康风险、评估干预效果并推进预防医学的模型。合作方还包括斯德罗特市政府、Sapir 学术学院与斯德罗特发展基金会，以色列创新局将提供约 6900 万谢克尔资助；项目计划招募约 1 万名斯德罗特及周边居民做长期健康监测，把医疗数据、环境信息与社区数据结合建模，并与 MIT、以色列理工学院的科学家及 Clalit、Leumit 两家健康服务机构合作。</p>
+<p><strong>为什么重要：</strong> 这是“人群级长期数据 + 前沿算力”的预防医学实验场：1 万人的纵向医疗与环境数据正是健康预测模型最缺的原料。成败不在模型演示，而在居民知情同意、数据归谁、预测结果如何进入真实诊疗——这些细节目前均未公布。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.reuters.com/business/healthcare-pharmaceuticals/nvidia-help-develop-research-centre-with-israels-sheba-medical-center-2026-12-20/</li>
+<li>https://en.globes.co.il/en/article-nvidia-teams-with-sheba-on-sderot-ai-health-project-1001568203</li>
+</ul>
+<hr>
+<p>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。</p>
+<footer>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。<br>由 Muse 每日自动生成 · <a href="index.html">归档首页</a></footer>
+</div>
+</body>
+</html>

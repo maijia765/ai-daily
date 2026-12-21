@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-21",
+    "headline": "OpenAI 声称证明 BSD 猜想秩形式，Lean 独立核查通过、尚待数学界审查"
+  },
+  {
+    "date": "2026-12-20",
+    "headline": "Anthropic 下一代 Opus 将封锁预训练研究，公开模型能力压在 Opus 5.5 附近"
+  },
+  {
     "date": "2026-12-19",
     "headline": "谷歌发布 Gemini Helium，同价替换 Hydrogen、输出 token 少四成"
   },
