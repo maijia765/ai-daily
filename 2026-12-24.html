@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 早报 2026-12-24：智谱开源 GLM-5.4 权重，754B 循环架构旗舰开放下载</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif; line-height: 1.75; background: #fafafa; color: #1a1a1a; }
+@media (prefers-color-scheme: dark) { body { background: #121212; color: #e8e8e8; } }
+.wrap { max-width: 780px; margin: 0 auto; padding: 24px 20px 64px; }
+.topbar { max-width: 780px; margin: 0 auto; padding: 16px 20px 0; }
+.topbar a { color: #888; text-decoration: none; font-size: 14px; }
+.topbar a:hover { text-decoration: underline; }
+h1 { font-size: 26px; line-height: 1.4; margin: 12px 0 4px; }
+h2 { font-size: 20px; margin: 36px 0 12px; padding-bottom: 8px; border-bottom: 2px solid #e0e0e0; }
+@media (prefers-color-scheme: dark) { h2 { border-bottom-color: #333; } }
+.meta { color: #888; font-size: 14px; margin-bottom: 8px; }
+blockquote { margin: 20px 0 8px; padding: 12px 16px; border-left: 4px solid #2563eb; background: #eef4ff; border-radius: 0 8px 8px 0; }
+@media (prefers-color-scheme: dark) { blockquote { background: #1a2333; } }
+blockquote p { margin: 0; font-weight: 600; }
+p { margin: 10px 0; }
+ul, ol { padding-left: 24px; }
+li { margin: 6px 0; }
+a { color: #2563eb; }
+figure { margin: 16px 0; }
+figure img { width: 100%; max-height: 420px; object-fit: cover; border-radius: 10px; display: block; background: #e8e8e8; }
+figcaption { font-size: 12px; color: #999; text-align: center; margin-top: 6px; }
+hr { border: none; border-top: 1px solid #e0e0e0; margin: 32px 0; }
+@media (prefers-color-scheme: dark) { hr { border-top-color: #333; } }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #e0e0e0; color: #999; font-size: 13px; }
+@media (prefers-color-scheme: dark) { footer { border-top-color: #333; } }
+.day-list { list-style: none; padding: 0; }
+.day-list li { margin: 0; padding: 16px 4px; border-bottom: 1px solid #e8e8e8; }
+@media (prefers-color-scheme: dark) { .day-list li { border-bottom-color: #2a2a2a; } }
+.day-list a { text-decoration: none; color: inherit; display: block; }
+.day-list a:hover .day-title { color: #2563eb; }
+.day-date { font-size: 13px; color: #999; }
+.day-title { font-size: 17px; font-weight: 600; margin-top: 2px; }
+.hero { margin: 24px 0 8px; }
+.hero p { color: #666; }
+@media (prefers-color-scheme: dark) { .hero p { color: #aaa; } }
+</style>
+</head>
+<body>
+<div class="topbar"><a href="index.html">← 全部早报</a></div>
+<div class="wrap">
+<h1>AI 早报 2026-12-24：智谱开源 GLM-5.4 权重，754B 循环架构旗舰开放下载</h1>
+<p>今日概览 · 7 条</p>
+<h2>3 分钟速览</h2>
+<ol>
+<li><strong>GLM-5.4 权重开源</strong>：智谱（Z.ai）12 月 23 日把 754B 旗舰权重放上 Hugging Face，780GB 的 MXFP8 检查点、100 万 token 上下文；许可证当天把 MaaS 安全审查门槛从 100 亿美元营收降到 10 亿美元。</li>
+<li><strong>OpenAI 把内部工程智能体做成 API 模板</strong>：Agents API 测试版新增 CI 诊断、代码审查、安全审查三款预置智能体，只读 GitHub 权限、无沙箱默认运行。</li>
+<li><strong>面壁 MiniCPM-o 5.5 发布</strong>：35B-A3B 原生全双工全模态智能体，边听边看边说边调工具；先开 API，权重后续开源。</li>
+<li><strong>商汤 SenseNova Decision 4B 开源</strong>：只做决策不写文章的 4B 模型，Apache-2.0，256K 上下文，8-bit 版 6.2GB 显存可本地跑。</li>
+<li><strong>Cohere 与 Aleph Alpha 合并完成</strong>：跨大西洋“主权 AI”公司统一用 Cohere 品牌，Aleph Alpha 两名高管出任 COO 与首席研究官。</li>
+</ol>
+<h2>要闻</h2>
+<blockquote>
+<p><strong>GLM-5.4 权重正式开源：754B、780GB，许可证门槛当天收紧十倍</strong></p>
+</blockquote>
+<figure><img src="https://images.flaviocopes.com/glm-5-4/og.jpg?v=44acc5da" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>智谱旗下 Z.ai 于 12 月 23 日在 Hugging Face 公开旗舰模型 GLM-5.4 的权重，这是它 11 月 23 日在自家产品上线、12 月开放 API 之后，最后补上的一块。检查点约 7540 亿参数（含 24 层视觉编码器），MXFP8 格式共约 780GB、282 个 safetensors 文件，另有约 1.5TB 的 BF16 版本；上下文 1,048,576 token、最大输出 128K。它是 Z.ai 首款 Loop Transformer 旗舰：磁盘上存 78 层，其中 28 层中间块循环跑两遍，每 token 实际穿过 106 层计算；官方称这一设计让 754B 检查点达到可比 2T–3T 参数模型的智能水平（厂商口径，尚待独立验证）。模型卡列出 SGLang、vLLM、TokenSpeed 与 Transformers 四条部署路径。更值得留意的是许可证：GLM-5.4 采用自有许可证，允许使用、修改、再分发与销售，但年营收（含关联方）超过门槛的模型即服务（MaaS）运营商须先通过 Z.ai 安全审查；该门槛在首个提交中为 100 亿美元，约四小时后（UTC 15:32）被改到 10 亿美元。</p>
+<p><strong>为什么重要：</strong> 这是国产开源里少有的“旗舰本体”而非蒸馏小模型，循环层架构也第一次以可下载权重形式接受检验。但 780GB 决定了它只属于数据中心和租卡集群，普通自部署者只能用 API；许可证门槛当天从 100 亿降到 10 亿，则说明“开源”附带的那道安全审查闸门，瞄准的正是大型托管转售商。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://huggingface.co/zai-org/GLM-5.4</li>
+<li>https://z.ai/blog/glm-5.4</li>
+<li>https://x.com/Zai_org/status/2135764857261838341</li>
+</ul>
+<blockquote>
+<p><strong>面壁 MiniCPM-o 5.5：边听边看边说，还能同时调工具</strong></p>
+</blockquote>
+<figure><img src="https://opengraph.githubassets.com/6fbd18ff30aa11a58c9060ae23c986fa46950a83ebfa9b6dbaf94e6194e43488/OpenBMB/MiniCPM-o" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>面壁智能与 OpenBMB 于 12 月 23 日在北京 TechDay 发布 MiniCPM-o 5.5，官方定位为“原生全双工全模态智能体”：持续接收音频与画面输入的同时思考、说话并调用工具，而不是轮流对话。模型为 35B-A3B 的 MoE 架构，总参数约 350 亿、每 token 激活约 30 亿；技术核心是把 Omni-Flow 扩展为 OmniAgent-Flow，用时分复用安排不等长的思考片段与工具调用，尽量不打断对话。官方公布的评测（厂商口径，未经第三方复现）称其在 Omni-StreamingEval 得 75.1 分，高于豆包 Seed-Realtime-1.0 的 61.5 与 Gemini 4 Live 的约 48.5。发布形态要分清：当天开放的是 API 与在线体验、以及桌面智能体框架 CPM-o Desktop，权重、代码与部署指南在仓库中仍标注“即将发布”，许可证也未公布。</p>
+<p><strong>为什么重要：</strong> 实时语音模型比拼的下一站是“说话时能不能干活”——工具调用一旦必须等对话停下，智能体就退回对讲机。MiniCPM-o 5.5 把调度问题摆到台面上，但权重未开、跑分全是自报，今天能验证的只有 API 体感。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://github.com/OpenBMB/MiniCPM-V</li>
+</ul>
+<h2>开发生态</h2>
+<blockquote>
+<p><strong>OpenAI Agents API 新增三款预置智能体：把内部代码审查员打包出售</strong></p>
+</blockquote>
+<figure><img src="https://news.littlewolflabs.com/images/posts/2026-12-23-openai-agents-api-prebuilt-templates.webp" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>OpenAI 于 12 月 23 日为 Agents API 测试版新增三款可自定义的预置智能体，源自其工程师内部审查 PR、排查不稳定测试所用的提示词、技能与配置：CI 诊断（openai-ci-v1）拿仓库与已完成的 GitHub Actions 运行 ID，定位日志中第一个相关错误并核对是否在历史运行中出现过；代码审查（openai-code-review-v1）对比 PR 的 head 与 merge base，追踪同一输入在两版代码中的路径，按影响排序潜在回归；安全审查（openai-security-v1）从 diff 出发，问谁能触达改动代码、新增了什么访问路径、哪些防护仍在。三者默认无沙箱运行，只通过保险库中的只读 GitHub 令牌读代码（权限按任务最小化），会话级可覆盖模型与推理强度，也可启用并行子智能体；OpenAI 未公布独立定价，按所选模型与工具的标准费率计费，也未公布真实仓库上的准确率。</p>
+<p><strong>为什么重要：</strong> OpenAI 卖的不再只是 token，而是自己内部验证过的工程工作流本身——这直接挤压独立代码审查与 CI 分诊工具的生存空间。只读权限、无沙箱的克制设计也说明其定位是“给建议”而非“替你合并”，最终合并权仍须留在维护者手里。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review</li>
+<li>https://x.com/OpenAIDevs/status/2135824420178682339</li>
+</ul>
+<blockquote>
+<p><strong>Google Antigravity 远程智能体向所有个人计划开放</strong></p>
+</blockquote>
+<figure><img src="https://vibecoding.inc/violet/library/coding-tools/mechanical-keyboard.jpg" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>Google 于 12 月 22 日发布 Antigravity 桌面版 v2.43.0，12 月 23 日跟进 CLI 1.6.3：此前限于付费档位的网页版 Remote Agents（在 Google 云端运行的编码智能体，本机可以关机）向所有个人 Google 账户计划开放，包括免费、Google AI Plus 与 Pro 试用。网页版同时补齐 MCP Apps、对话分叉、自定义 Orchestrator 规划/执行模型等桌面能力；插件在桌面与远程环境间双向同步，但新同步的本地 hooks 会被暂停、待人工审查；不受信任的本地文件夹则进入 Restricted Mode，阻断仓库自带的 MCP、hooks 与插件可执行文件。</p>
+<p><strong>为什么重要：</strong> 云端编码智能体从付费功能变成默认入口，竞争点随之从“有没有”转向“敢不敢让它跑”——插件同步暂停 hooks、未受信任文件夹限权，都是在为“克隆一个仓库就可能执行陌生代码”这个老问题补闸门。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://antigravity.google/docs/changelog</li>
+</ul>
+<blockquote>
+<p><strong>商汤开源 SenseNova Decision 4B：只做判断，不写文章</strong></p>
+</blockquote>
+<figure><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/sensenova/SenseNova-Decision-4B.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>商汤于 12 月 23 日发布并开源 SenseNova Decision 4B，一个 40 亿参数的多模态决策模型：输入文本、图片或视频加一组候选答案，一次前向传播返回概率、边界框或时间段等结构化结果，不生成开放式文本。权重与推理代码采用 Apache-2.0，上下文最长 256K；官方称文本决策中位耗时 41 毫秒、视觉决策 125 毫秒，8-bit 量化版仅需 6.2GB 显存，可在 RTX 3060 8GB 等消费级显卡或 Mac mini 上本地部署。其在自家 Decision Index 0.4.1 上自报综合 77.41 分、视觉 79.02 分（同量级第一，厂商口径），并给出 2%–3% 量级的期望校准误差，供业务系统做自动放行、拦截或转人工的阈值判断。</p>
+<p><strong>为什么重要：</strong> 大量生产系统需要的不是一段生成文本，而是一个快、便宜、带置信度的判断。把决策从生成模型里拆出来做成 4B 小模型、还能单卡私有部署，瞄准的正是审核、定位、分类这类高频调用的成本结构；分数是自家评测，校准误差能不能在真实流量上站住才是关键。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://huggingface.co/sensenova/SenseNova-Decision-4B</li>
+<li>https://www.ithome.com/1/046/560.htm</li>
+</ul>
+<h2>行业动态</h2>
+<blockquote>
+<p><strong>Cohere 与 Aleph Alpha 合并完成：跨大西洋“主权 AI”成型</strong></p>
+</blockquote>
+<figure><img src="https://aleph-alpha.com/_astro/00-cover.BtHIi-F8_Z2nxvVU.jpeg" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>加拿大 Cohere 与德国 Aleph Alpha 于 12 月 23 日宣布业务合并在取得全部监管批准后正式完成，合并后公司全球统一使用 Cohere 品牌，以加拿大与德国为双锚点，面向政府与强监管行业销售强调数据与技术自主可控的“主权 AI”。Aleph Alpha 前联席 CEO Ilhan Scheer 出任 Cohere 首席运营官，联合创始人 Samuel Weinbach 出任首席研究官，其研究、工程与产品团队整体并入。双方未披露交易对价、股权比例等财务条款，Aleph Alpha 现有模型与客户合同如何迁移也未在完成公告中说明；部署形态覆盖云、VPC、本地与气隙环境。</p>
+<p><strong>为什么重要：</strong> “主权 AI”从口号变成了一家横跨北美与欧洲、专门卖给政府和监管行业的公司，两地监管与数据要求同时压在一套产品线上。合并完成只是法律动作，两种研究文化、两条模型线能否并成一条，才是接下来要看的。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/</li>
+</ul>
+<blockquote>
+<p><strong>Kaiser 2.5 万名护士因 AI 保护条款罢工两天，复工安排再起争议</strong></p>
+</blockquote>
+<figure><img src="https://images.foxtv.com/static.foxla.com/www.foxla.com/content/uploads/2026/12/1200/630/gettyimages-2310385297.jpg?ve=1&tl=1" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>美国加州 Kaiser Permanente 约 2.5 万名注册护士与执业护士于 12 月 21 日至 23 日在 22 家机构罢工 48 小时，核心诉求是把 AI 保护写进劳动合同：保护护士与患者数据、告知护士 AI 何时用于患者护理、限制 AI 工具造成伤害时护士的个人责任，并允许护士拒绝使用其认为不安全的 AI 工具。工会称自 7 月以来数十轮谈判在 AI 条款上进展甚微，并指 Kaiser 的 AI 使用“不安全”（工会指控，未经独立证实）；Kaiser 回应称 AI 不提供护理、不替代临床判断，现有合同已包含相关原则、其提案还进一步明确适用于 AI，并称假期与呼吸道病毒高峰期罢工“不负责任”。罢工于 12 月 23 日晨结束，但复工节奏再起争议：工会称 Kaiser 计划让护士多停工 24 小时，Kaiser 否认是变相停工，称因已承诺替班护士三个完整班次，护士将在 12 月 23 至 24 日分批返回。</p>
+<p><strong>为什么重要：</strong> AI 治理第一次以罢工形式进入美国医疗劳资谈判，要的不是停用 AI，而是把数据、责任与拒绝权写成可执行的合同语言。医院说原则已有、护士说太模糊靠不住——这类争议最终拼的是合同文本，而不是发布会表态。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://nurse.org/news/kaiser-nurses-strike-ai-december-2026/</li>
+<li>https://foxla.com/news/kaiser-strike-over-ai-in-workplace-december-2026</li>
+</ul>
+<p>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。</p>
+<footer>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。<br>由 Muse 每日自动生成 · <a href="index.html">归档首页</a></footer>
+</div>
+</body>
+</html>
