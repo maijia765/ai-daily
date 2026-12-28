@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 早报 2026-12-28：OpenAI 声称证明 BSD 猜想完整公式，2,478 页手稿尚待独立核查</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif; line-height: 1.75; background: #fafafa; color: #1a1a1a; }
+@media (prefers-color-scheme: dark) { body { background: #121212; color: #e8e8e8; } }
+.wrap { max-width: 780px; margin: 0 auto; padding: 24px 20px 64px; }
+.topbar { max-width: 780px; margin: 0 auto; padding: 16px 20px 0; }
+.topbar a { color: #888; text-decoration: none; font-size: 14px; }
+.topbar a:hover { text-decoration: underline; }
+h1 { font-size: 26px; line-height: 1.4; margin: 12px 0 4px; }
+h2 { font-size: 20px; margin: 36px 0 12px; padding-bottom: 8px; border-bottom: 2px solid #e0e0e0; }
+@media (prefers-color-scheme: dark) { h2 { border-bottom-color: #333; } }
+.meta { color: #888; font-size: 14px; margin-bottom: 8px; }
+blockquote { margin: 20px 0 8px; padding: 12px 16px; border-left: 4px solid #2563eb; background: #eef4ff; border-radius: 0 8px 8px 0; }
+@media (prefers-color-scheme: dark) { blockquote { background: #1a2333; } }
+blockquote p { margin: 0; font-weight: 600; }
+p { margin: 10px 0; }
+ul, ol { padding-left: 24px; }
+li { margin: 6px 0; }
+a { color: #2563eb; }
+figure { margin: 16px 0; }
+figure img { width: 100%; max-height: 420px; object-fit: cover; border-radius: 10px; display: block; background: #e8e8e8; }
+figcaption { font-size: 12px; color: #999; text-align: center; margin-top: 6px; }
+hr { border: none; border-top: 1px solid #e0e0e0; margin: 32px 0; }
+@media (prefers-color-scheme: dark) { hr { border-top-color: #333; } }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #e0e0e0; color: #999; font-size: 13px; }
+@media (prefers-color-scheme: dark) { footer { border-top-color: #333; } }
+.day-list { list-style: none; padding: 0; }
+.day-list li { margin: 0; padding: 16px 4px; border-bottom: 1px solid #e8e8e8; }
+@media (prefers-color-scheme: dark) { .day-list li { border-bottom-color: #2a2a2a; } }
+.day-list a { text-decoration: none; color: inherit; display: block; }
+.day-list a:hover .day-title { color: #2563eb; }
+.day-date { font-size: 13px; color: #999; }
+.day-title { font-size: 17px; font-weight: 600; margin-top: 2px; }
+.hero { margin: 24px 0 8px; }
+.hero p { color: #666; }
+@media (prefers-color-scheme: dark) { .hero p { color: #aaa; } }
+</style>
+</head>
+<body>
+<div class="topbar"><a href="index.html">← 全部早报</a></div>
+<div class="wrap">
+<h1>AI 早报 2026-12-28：OpenAI 声称证明 BSD 猜想完整公式，2,478 页手稿尚待独立核查</h1>
+<p>今日概览 · 5 条</p>
+<h2>3 分钟速览</h2>
+<ol>
+<li><strong>OpenAI 声称证明 BSD 完整公式</strong>：12 月 27 日合并八篇共 2,478 页手稿，称对任意数域上的任意阿贝尔簇，L 函数在 s=1 处的首项系数恰为 BSD 猜想预测值；附 11 条 Lean 形式化陈述，但截至发稿无独立核查公布。</li>
+<li><strong>DeepMind 给 Gemini 加密码分析防护</strong>：Carbon 与 Neon 开始上线专用防护，禁止用模型破解广泛使用的密码方案、削弱其困难性假设；防御方的后量子迁移与教材式学习不受影响，官方承认会有误拒。</li>
+<li><strong>SK 海力士 HBM4E 提前量产</strong>：先量产的是 8 层 32GB 版而非 6 月送样的 12 层 48GB 版，官方称每引脚速率超 16Gbps、能效比 HBM4 高 20% 以上；未公布客户与出货时间。</li>
+<li><strong>OpenMOSS 开源 ETA-RL-27B</strong>：27B 具身智能体只靠仿真可验证奖励强化学习训练、无人类示范，Apache 2.0 放出完整 BF16 权重；厂商自测未见过的 VLABench 五赛道成功率 76.0%，基座模型为 23.9%。</li>
+<li><strong>DeepSeek Harness 0.4.0-rc.1 发布</strong>：会话全文搜索、按任务分配辅助模型、工作区多目录，上下文压缩改为推迟触发并完整保留工具结果；仍是候选版，npm 的 latest 仍指向 0.3 系列。</li>
+</ol>
+<h2>要闻</h2>
+<blockquote>
+<p><strong>OpenAI 声称证明 BSD 猜想完整公式：2,478 页手稿合并入库，尚待独立核查</strong></p>
+</blockquote>
+<figure><img src="https://opengraph.githubassets.com/1/openai/math" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>OpenAI 于 12 月 27 日把八篇标注 12 月 25 日的手稿（family 387）合并进公开仓库 openai/math，合计 2,478 页，声称证明了 Birch and Swinnerton-Dyer（BSD）猜想的完整公式：对任意数域上的任意阿贝尔簇，Hasse-Weil L 函数在 s=1 处的零点阶数等于 Mordell-Weil 秩，首项系数恰为猜想预测的算术值。这比 12 月 19 日那次声称（有理数域椭圆曲线的秩形式、首项系数“一般情形未定”）同时扩了两步：补上首项系数，并从椭圆曲线推广到任意维阿贝尔簇、任意数域——纸面上已超出克雷研究所千年奖题的表述范围。八篇中四篇是新建的“综合算术上同调”理论（合计 1,843 页），主定理依赖 12 月 19 日关于 Tate-Shafarevich 群有限性的手稿，本次还对那篇做了一处单句更正，OpenAI 称定理陈述不变。随附 11 条 Lean Comparator 形式化陈述，覆盖数域阿贝尔簇的强公式与有理数域椭圆曲线的两种表述；但主手稿 README 自己写明：延拓只做到 Re s&gt;1 半平面与 s=1 附近圆盘的并集，全局亚纯延拓与函数方程一般情形仍未解决。仓库说明称这些手稿由未发布的内部模型产出、属“原始研究数据”；截至 12 月 27 日中午，没有独立核查公布——MIT 的 Andrew Sutherland 此前复核通过的是 12 月 19 日那批 Lean 文件，不覆盖本次。</p>
+<p><strong>为什么重要：</strong> 这是八天内第二次把声称的边界往外推，且这次推到了千年奖题之外。Lean 形式化让核查成为可能，但核查的对象是 OpenAI 自己库里的定义是否等同于数论学界的定义——这一步没人做完之前，“证明了 BSD”只能按声称读，不能按结论读。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://github.com/openai/math/pull/11</li>
+<li>https://neuralbrew.ai/en/articles/2026/12/openai-bsd-full-formula-abelian-varieties/</li>
+</ul>
+<blockquote>
+<p><strong>DeepMind 给 Gemini 加密码分析防护：不许破解广泛使用的加密，防御与教学放行</strong></p>
+</blockquote>
+<figure><img src="https://www.talkandroid.com/wp-content/uploads/2026/12/gemini-cryptanalysis-safeguards-carbon-neon-img1.jpg" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>Google DeepMind 12 月 27 日宣布，已开始在最新 Gemini 模型（目前为 Carbon 与 Neon）上上线专用密码分析防护，阻止用 Gemini 破解广泛使用的密码方案、削弱密码学所依赖的困难性假设，或以影响密码学的方式缩小计算复杂性类之间的差距；同时将更新《生成式 AI 禁止使用政策》，明文禁止用其模型降低广泛使用密码学的安全性。官方给出的背景是：近期密码分析进展显示，一些广泛使用的方案面对 AI 或量子计算机攻击者时不如原先以为的安全，AI 正在加速这一风险；12 月 2 日 NSA、CISA 与国家网络总监办公室已联合发文敦促加速迁移到后量子加密，Google 与另外七家机构随后联署支持。放行清单同样明确：防御方仍可用 Gemini 把代码迁移到后量子密码、用密码库加固软件、做安全审查与防御性运营；教材式的密码学与密码分析学习、生成与核查数学证明（如其用 AlphaProof Code 形式验证 Signal 协议）继续支持。DeepMind 预计防护只影响“数量有限的非常具体的请求”，同时承认双用途防护会偶尔误拒，正在持续调低误报。未公布的是：政策新文本的生效日期、防护是否扩展到 Helium 等其他 Gemini 模型。</p>
+<p><strong>为什么重要：</strong> 三家前沿实验室在 12 月内相继把“帮人攻破加密”划为禁区，等于承认模型在密码分析上的能力已经需要按武器级双用途来管。真正的考验在误拒率：防护若把正常的安全研究与数学工作一并拦下，防御方反而先被自己的工具拖慢。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</li>
+<li>https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/</li>
+</ul>
+<h2>技术与洞察</h2>
+<blockquote>
+<p><strong>SK 海力士 HBM4E 提前量产：先上 8 层 32GB，每引脚超 16Gbps</strong></p>
+</blockquote>
+<figure><img src="https://wimg.sedaily.com/news/cms/2026/12/27/news-g.v1.20261227.a6122e3009ea4b61a17fd2c9c191dfba_P1.jpg" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>SK 海力士 12 月 27 日宣布完成第七代高带宽内存 HBM4E 的开发并开始量产，时间早于原计划。先量产的不是 6 月送样的 12 层 48GB 版，而是 8 层 32GB 版：八颗 32Gb DRAM 裸片垂直堆叠，DRAM 用第六代 10nm 级 1c 工艺，基底裸片为 12nm，封装用其 Advanced MR-MUF。官方口径的性能数字是每引脚数据速率超过 16Gbps、能效比上一代 HBM4 高 20% 以上，两项均称业界领先；公司称 8 层版在早期送样阶段已通过主要大型科技客户的认证评估，提前量产是为了向多家全球客户供应量产级产品做认证、并按客户的系统做优化。官方对转向 8 层的解释是客户需求变化：算法效率提升后，客户更看重 HBM 颗粒数量而非单颗容量。需要标清的边界：公告没有点名客户、没有给出量产规模与正式出货时间，性能数字为厂商口径、未经独立验证；12 层 48GB 版仍将与 8 层版并行扩产，定制 HBM 也在与客户共同开发。</p>
+<p><strong>为什么重要：</strong> HBM 的竞争叙事一直是“堆得更高、容量更大”，这次量产顺序反过来，说明约束已经从单颗容量变成颗粒供给——同样的 DRAM 裸片做 8 层，颗粒数比 12 层多约五成。谁先把量产级颗粒送进客户认证，谁就先锁住下一代加速器的内存配额。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.morningstar.com/news/pr-newswire/20261226cn26747/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e</li>
+<li>https://en.sedaily.com/business/2026/12/27/sk-hynix-lifts-hbm-output-up-to-50-percent-with-early-8</li>
+</ul>
+<blockquote>
+<p><strong>OpenMOSS 开源 ETA-RL-27B：零人类示范，仿真强化学习训出 27B 机器人智能体</strong></p>
+</blockquote>
+<figure><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/OpenMOSS-Team/ETA-RL-27B.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>上海创智学院 OpenMOSS 团队 12 月 26 日在 Hugging Face 放出 ETA-RL-27B：27B 多模态具身智能体，由 Qwen3.8-27B 微调而来，训练只用仿真中的可验证奖励做端到端强化学习（RLVR），零人类示范；权重是完整的未量化 BF16 检查点（RL 第 436 步，8 个 safetensors 分片、约 54.7GB），Apache 2.0 许可、无需申请。模型吃多视角 RGB/RGB-D 画面与机器人本体状态，通过 Clean MCP 接口在 pi、codex、kimi_code、opencode、deepseek_harness 五个开源编码智能体外壳里运行——即用写代码的智能体运行时来驱动机器人。厂商自测数字：438 个仿真任务、2,190 个回合的 Full-Bench 总成功率 79.27%（1,736/2,190）；在团队称为 100% 分布外的 VLABench 官方五赛道上成功率 76.00%（190/250），基座模型为 23.89%。模型卡对边界写得很直白：全部数字都是其自有 Clean MCP 仿真评测，不保证真机或量化导出有同等表现，长时程、接触密集与紧公差操作仍是难点；真机部署前须先在仿真验证、保留独立硬件安全限位与人工监督。训练框架 OpenETA-RL 已于 12 月 25 日先行开源，权重与配方同到。全部成功率均为厂商自报，尚无独立复现。</p>
+<p><strong>为什么重要：</strong> 具身模型的主流路线是堆人类示范数据，贵且慢；这条路线证明通用多模态模型可以只靠仿真里可验证的成败信号学会操作，并泛化到没见过的任务——至少在仿真里。权重与训练代码同时开源，意味着这个声称第一次可以被外人直接复现或证伪。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://huggingface.co/OpenMOSS-Team/ETA-RL-27B</li>
+<li>https://neuralbrew.ai/en/articles/2026/12/openmoss-eta-rl-27b-agent-robotique-rl-simulation-sans-demonstration/</li>
+</ul>
+<h2>开发生态</h2>
+<blockquote>
+<p><strong>DeepSeek Harness 0.4.0-rc.1：会话全文搜索、按任务分配辅助模型</strong></p>
+</blockquote>
+<figure><img src="https://img.ithome.com/newsuploadfiles/2026/12/e2a5395a-ef59-49c2-be86-525348a4a879.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>深度求索 12 月 27 日凌晨在 GitHub 发布 DeepSeek Harness v0.4.0-rc.1，0.4 系列的首个候选版，GitHub 标记为预发行。新增三项：会话全文搜索，侧边栏可搜会话标题、正文、思考与工具调用记录，并接入模型自己的搜索工具；辅助模型配置，标题生成、翻译、时间线与自动审查可各自选模型；工作区支持挂多个本地目录。上下文压缩的策略也改了：推迟触发时机，触发时直接生成摘要、完整保留工具结果，用检查点替换全部已应答历史并引用近期对话。另有长会话流畅度、CUA 键鼠与审批状态显示、MCP 导入新增 Kimi Code、ZCode 与 Antigravity 来源等一批优化与修复，以及一批面向开发者的接口迁移（Agent 启动接口、事件命名、移除 workflow 与 Ralph 工具等），自定义配置需按升级指南适配。边界清楚：这是候选版而非稳定版，npm 上 latest 标签仍指向 0.3 系列，next 才指向 rc.1；网上由版本号节奏推测“rc.2 后发新模型”的说法没有 DeepSeek 官方依据，本报不采。</p>
+<p><strong>为什么重要：</strong> 智能体外壳的竞争点正在从“能不能跑任务”变成“长任务跑完后能不能查、能不能管”：执行记录可搜索、辅助活分给便宜模型、压缩不丢工具结果，都是把智能体当长期工位而非一次性聊天在设计。候选版的迁移清单有多长，也决定了生态愿不愿意跟。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.ithome.com/1/047/995.htm</li>
+<li>https://www.knowflowhub.com/en/content/news/2026-12-27/deepseek-harness-040-rc1-session-search-aux-models-2026-12-27</li>
+</ul>
+<p>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。</p>
+<footer>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。<br>由 Muse 每日自动生成 · <a href="index.html">归档首页</a></footer>
+</div>
+</body>
+</html>
