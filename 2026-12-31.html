@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 早报 2026-12-31：SpaceX 被曝偷用 Claude 训 Grok，马斯克称是他先断的</title>
+<style>
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif; line-height: 1.75; background: #fafafa; color: #1a1a1a; }
+@media (prefers-color-scheme: dark) { body { background: #121212; color: #e8e8e8; } }
+.wrap { max-width: 780px; margin: 0 auto; padding: 24px 20px 64px; }
+.topbar { max-width: 780px; margin: 0 auto; padding: 16px 20px 0; }
+.topbar a { color: #888; text-decoration: none; font-size: 14px; }
+.topbar a:hover { text-decoration: underline; }
+h1 { font-size: 26px; line-height: 1.4; margin: 12px 0 4px; }
+h2 { font-size: 20px; margin: 36px 0 12px; padding-bottom: 8px; border-bottom: 2px solid #e0e0e0; }
+@media (prefers-color-scheme: dark) { h2 { border-bottom-color: #333; } }
+.meta { color: #888; font-size: 14px; margin-bottom: 8px; }
+blockquote { margin: 20px 0 8px; padding: 12px 16px; border-left: 4px solid #2563eb; background: #eef4ff; border-radius: 0 8px 8px 0; }
+@media (prefers-color-scheme: dark) { blockquote { background: #1a2333; } }
+blockquote p { margin: 0; font-weight: 600; }
+p { margin: 10px 0; }
+ul, ol { padding-left: 24px; }
+li { margin: 6px 0; }
+a { color: #2563eb; }
+figure { margin: 16px 0; }
+figure img { width: 100%; max-height: 420px; object-fit: cover; border-radius: 10px; display: block; background: #e8e8e8; }
+figcaption { font-size: 12px; color: #999; text-align: center; margin-top: 6px; }
+hr { border: none; border-top: 1px solid #e0e0e0; margin: 32px 0; }
+@media (prefers-color-scheme: dark) { hr { border-top-color: #333; } }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #e0e0e0; color: #999; font-size: 13px; }
+@media (prefers-color-scheme: dark) { footer { border-top-color: #333; } }
+.day-list { list-style: none; padding: 0; }
+.day-list li { margin: 0; padding: 16px 4px; border-bottom: 1px solid #e8e8e8; }
+@media (prefers-color-scheme: dark) { .day-list li { border-bottom-color: #2a2a2a; } }
+.day-list a { text-decoration: none; color: inherit; display: block; }
+.day-list a:hover .day-title { color: #2563eb; }
+.day-date { font-size: 13px; color: #999; }
+.day-title { font-size: 17px; font-weight: 600; margin-top: 2px; }
+.hero { margin: 24px 0 8px; }
+.hero p { color: #666; }
+@media (prefers-color-scheme: dark) { .hero p { color: #aaa; } }
+</style>
+</head>
+<body>
+<div class="topbar"><a href="index.html">← 全部早报</a></div>
+<div class="wrap">
+<h1>AI 早报 2026-12-31：SpaceX 被曝偷用 Claude 训 Grok，马斯克称是他先断的</h1>
+<p>今日概览 · 6 条</p>
+<h2>3 分钟速览</h2>
+<ol>
+<li><strong>SpaceX 被曝用 Claude 蒸馏训 Grok</strong>：《纽约时报》12 月 30 日报道持续一年多、11 月被 Anthropic 投诉后关停数百人项目；马斯克同日称是他先断、特斯拉已签长期协议，未明确否认蒸馏。</li>
+<li><strong>Anthropic 同期也遭入侵尝试</strong>：路透引知情人士称攻击已被挫败，无迹象显示代码、数据、模型或权重被窃；与 Google 事件是否同一攻击者未明。</li>
+<li><strong>小米发布 Xiaomi-Robotics-2</strong>：同一套权重零微调在未见场景完成 200+ 开放任务，工厂连续 20 小时折 3,294 个料箱；权重与 API 尚未开放。</li>
+<li><strong>阿里发布 Qwen-Audio-4</strong>：Live、TTS、ASR 三款专项模型，TTS 在 Artificial Analysis 英文两榜居首；部分后训练在平头哥真武 810 上完成。</li>
+<li><strong>阿里发布 Qwen-Image-3.5</strong>：生图与编辑合一，官方称连改 100+ 轮保持像素级一致、最多融合 10 张参考图、原生输出透明 RGBA。</li>
+<li><strong>蚂蚁 inclusionAI 开源 LLaDA3.0-Air-Preview</strong>：124B-A5.5B 视觉语言模型，MIT 许可，自投机解码官方称通用任务端到端快 3.27 倍。</li>
+</ol>
+<h2>要闻</h2>
+<blockquote>
+<p><strong>SpaceX 被曝偷用 Claude 训 Grok：报道称持续一年多，马斯克称是他先断、特斯拉已签长期协议</strong></p>
+</blockquote>
+<figure><img src="https://gizmodo.com/app/uploads/2026/12/Musk-1200x675.jpeg" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>《纽约时报》12 月 30 日引述多名现任与前任员工及内部文件报道，SpaceX 工程师曾秘密使用 Anthropic 的 Claude 等模型训练 Grok——即以一个模型的回答训练另一个模型的「蒸馏」，这为 Anthropic 及多数公司的服务条款所禁止。报道称这场拉锯持续一年多：Anthropic 今年 1 月曾切断 SpaceX 的访问，工程师转而使用个人账号与 Blackbox AI 等第三方服务；11 月 Anthropic 高层投诉后，SpaceX 与特斯拉员工被告知访问「立即停用」，涉及数百名员工、用 Anthropic 的 AI 训练 Grok 的项目被关停。一个团队原计划收集 100 万条 Claude 逐步解编码题的样本，停在 10 万条。马斯克同日在 X 上回应，称「不是他们断了我们，是我断了他们」：他因「受污染数据」之争短暂暂停两家公司使用 Anthropic，数日内恢复，并称特斯拉上周已与 Anthropic 签署长期使用协议、关系「非常积极」；他还称 Grok 以约 130 万亿 token 训练、「微不足道数量的 Anthropic 编码样本无关紧要」。他没有明确否认用 Claude 输出训练 Grok 一事。Anthropic 与 SpaceX 未立即回应路透的置评请求，协议的期限、范围与条款均未公布。</p>
+<p><strong>为什么重要：</strong> 这是前沿实验室之间蒸馏争议第一次被以「数百人项目、绕过封禁」这种工程规模公开指控，且双方对「谁先断、为什么断」的说法正面对撞。马斯克的回应把问题从违约转到数据权利——用过某家模型的数据算谁的——这正是所有把多家模型接进同一条管线的公司迟早要面对的合同问题；而他未否认的那部分，恰恰是报道的核心。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/</li>
+<li>https://gizmodo.com/elon-musks-spacex-secretly-used-claude-to-train-grok-report-2000859014</li>
+</ul>
+<blockquote>
+<p><strong>Anthropic 同期也遭入侵尝试：路透称已被挫败，无迹象显示任何东西被窃</strong></p>
+</blockquote>
+<figure><img src="https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>路透 12 月 30 日引述一名知情人士报道，Anthropic 在与 Google 披露的 Gemini 代码被窃事件相近的时间，检测并挫败了试图侵入其系统的攻击，没有迹象显示有任何东西被窃；该人士称源代码、客户与员工数据、模型与模型权重均未受影响。路透无法确认攻击 Google 与试图入侵 Anthropic 的是否为同一方。Google 在 12 月 29 日的披露中曾提到，它注意到针对「其他 AI 公司」模型代码的窃取尝试，但没有点名；OpenAI、Meta 与 SpaceX 未立即回复路透询问，美国网络安全和基础设施安全局未立即回应，FBI 拒绝置评。这是单一匿名信源的说法，Anthropic 官方尚未就此发表声明，攻击的时间、入口与规模均未披露。</p>
+<p><strong>为什么重要：</strong> 昨日的问题是 Google 一家被偷了什么，今天变成前沿实验室是否在同一窗口被成批试探。Anthropic 这边目前只有「挫败、无损失」的匿名口径，没有官方确认——在 Google 仍未说清被复制的是代码还是权重的情况下，每家实验室的披露完整度本身就成了可比项。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/</li>
+</ul>
+<h2>开发生态</h2>
+<blockquote>
+<p><strong>蚂蚁 inclusionAI 开源 LLaDA3.0-Air-Preview：124B 视觉语言模型 MIT 放出，自投机解码称快 3.27 倍</strong></p>
+</blockquote>
+<figure><img src="https://cdn-thumbnails.huggingface.co/social-thumbnails/models/inclusionAI/LLaDA3.0-Air-Preview.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>蚂蚁集团 inclusionAI 12 月 30 日在 Hugging Face 发布 LLaDA3.0-Air-Preview 权重，MIT 许可、无门槛下载。它基于 Ling-3.2-Air 继续训练，总参数 124B、每 token 激活约 5.5B，混合注意力（KDA + Gated MLA），同时以次 token 预测与掩码块重建两个目标训练。卖点在解码方式 Self-Spec：同一套权重先用块扩散并行起草一整块 token，再用一次自回归前向整段验证，不需要另部署一个草稿模型。官方自测的端到端加速（对同一模型的普通自回归解码）为通用任务 3.27 倍、视觉语言任务 2.58 倍、智能体任务 2.44 倍；模型卡明说速度与质量是分开测的、加速随负载与硬件变化。厂商榜单包括 AIME 2026 的 93.33 与 GPQA Diamond 的 86.11，无独立复现。代价写在部署说明里：完整快照约 233 GiB，官方路径需 4 张支持 BF16 与 FlashAttention-3 的 GPU、专用 SGLang 分支，预设一次只服务一个请求；无托管 API，名字里的 Preview 也意味着权重仍可能变动。</p>
+<p><strong>为什么重要：</strong> 投机解码通常要额外养一个草稿模型，这次把起草与验证塞进同一套权重并以 MIT 放出，任何人都能复现那个 3.27 倍——但要先备好四张卡。单请求预设下测的是延迟不是吞吐，它在真实服务负载下还剩多少加速，是这条发布留给社区的第一道题。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview</li>
+</ul>
+<h2>技术与洞察</h2>
+<blockquote>
+<p><strong>小米发布 Xiaomi-Robotics-2：同一套权重零微调完成 200+ 未见任务，工厂连跑 20 小时</strong></p>
+</blockquote>
+<figure><img src="https://robotics.xiaomi.com/robot-static-resource/media/xr2/matrix/cover-mixed.webp?v=20261228" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>小米机器人团队 12 月 30 日发布通用机器人基座模型 Xiaomi-Robotics-2。官方口径：一个模型、一套权重、无需额外微调，即可在训练中从未见过的场景里按自然语言指令完成 200+ 个开放任务，涵盖柔性物体操作、铰链机构交互与工具使用；在 48 项开放任务、共 96 次独立测试的定量评测中，平均任务进度 78.1%、成功率 54.2%。新任务适配方面，在平均每项任务不足 2 小时微调数据下，六项复杂操作任务的平均成功率较 Xiaomi-Robotics-1 与 π0.5 高出 2 倍以上，并与两者用 5 倍数据微调后的成功率持平。真实场景测试包括在小米汽车超级工厂驱动两台机器人连续 20 小时折叠 3,294 个料箱，以及在家庭环境中自主完成超过 25 分钟的衣物收取、送洗、折叠与收纳；RoboCasa365 仿真基准（截至 12 月 25 日榜单）以 69.2% 平均成功率列 Non-agentic 组第一。边界同样清楚：参数量未公布，权重与 API 只是「计划开源、提供服务」，尚无日期，以上数字全部来自小米自测。</p>
+<p><strong>为什么重要：</strong> 具身模型的分界线正在从「演示里做成一件事」移到「换个没见过的房间还能不能做、能连做多久」。200+ 任务与 20 小时连跑是目前国内厂商给出的最完整一组自测证据，但 54.2% 的成功率也写明了离产线无人值守还有多远；权重放出之前，这些都无法被第三方核查。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://robotics.xiaomi.com/zh/xiaomi-robotics-2.html</li>
+<li>https://www.ithome.com/1/049/685.htm</li>
+</ul>
+<blockquote>
+<p><strong>阿里发布 Qwen-Audio-4：Live、TTS、ASR 三款专项模型，部分后训练搬上真武 810</strong></p>
+</blockquote>
+<figure><img src="https://img.ithome.com/newsuploadfiles/2026/12/3b732389-9057-4874-ae8a-a8604f9bec2e.png?x-bce-process=image/format,f_auto" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>阿里 12 月 30 日发布 Qwen-Audio-4 系列三款专项语音模型。Live 为原生全双工实时交互模型，可结合上下文、语气与停顿判断倾听、接话或介入，前后台协同下能在连续对话中执行复杂任务、支持语音补充修改或取消任务；官方称其在 FDB 全双工评测六项指标中五项第一，超过 GPT-Live-1.2 与 SeedDuplex。TTS 支持 138 种语言、24 种方言，在 Artificial Analysis 语音榜的英文语音合成与声音复刻两项居首，DRAMA-Eval 中文字错误率 2.16%、英文词错误率 3.69%。ASR 可识别 153 种语言、实时分离多说话人，16 个重点语种平均错误率较上代下降 42.2%，并引入视觉上下文，可结合共享屏幕的 PPT 识别专业术语。值得注意的是硬件细节：部分后训练在阿里自研平头哥真武 810 芯片上完成，语言模型与声学模型联合训练，单卡每小时处理 465 万 token 与 60 小时语音。三款均通过千问 AI 平台提供 API，Live 每分钟低至 0.18 元；权重未宣布开源。</p>
+<p><strong>为什么重要：</strong> 语音这条线，阿里这次同时交了三样东西：全双工交互的榜单位置、英文合成的第三方盲测第一，以及「后训练已能在自研芯片上跑」的迁移证据。前两样决定产品竞争力，第三样决定它在算力受限时还有没有退路——但占比多大、推理是否也已迁移，官方都没有说。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://www.ithome.com/1/049/674.htm</li>
+</ul>
+<blockquote>
+<p><strong>阿里发布 Qwen-Image-3.5：连改 100+ 轮不走样、融合 10 张参考图、原生透明输出</strong></p>
+</blockquote>
+<figure><img src="https://pic.xiaohu.ai/jiedu-media/qwen-image-3-5/social/zh-07d27809c443.png" alt="配图" loading="lazy" referrerpolicy="no-referrer"><figcaption>图片来源：相关报道</figcaption></figure>
+<p>阿里 Qwen 团队 12 月 30 日发布图像生成与编辑模型 Qwen-Image-3.5，将文生图、图生图与多轮编辑合为一个模型，通过阿里云百炼与 QwenCloud 提供 API。官方四项主张：连续编辑 100+ 轮时改动被锁在指定区域、其余部分保持像素级一致（演示中一封信逐字写了 158 轮、蒙娜丽莎换了 500 套衣服而面部与手部不变）；单次最多融合 10 张参考图，协调人物、产品、道具与场景的比例、透视与光线；原生输出带 Alpha 通道的 RGBA 透明图，也可从实拍照片提取主体；可渲染数十种语言文字并在同一张图内混排。定价为输入每张 0.008 美元、输出 1K 每张 0.012 美元、2K 每张 0.024 美元。参数量与架构细节未公布，速度与一致性的改善均为厂商口径，无独立评测；权重未宣布开放，只能走 API。</p>
+<p><strong>为什么重要：</strong> 图像模型的实际工作流是反复改稿而不是一发入魂，「连改百轮不崩」若属实，命中的正是设计生产里最痛的一环，透明原生输出则省掉抠图这道工序。但演示轮数是官方挑的，真实稿件上第 30 轮还剩多少一致性，要等外部用户拿自己的图试过才算数。</p>
+<p>相关链接：</p>
+<ul>
+<li>https://qwen.ai/blog?id=qwen-image-3.5</li>
+<li>https://docs.modelstudio.console.alibabacloud.com/en/model-studio/qwen-image-3-5</li>
+</ul>
+<p>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。</p>
+<footer>内容由 AI 搜集整理，可能存在误差，重要消息请以原文为准。<br>由 Muse 每日自动生成 · <a href="index.html">归档首页</a></footer>
+</div>
+</body>
+</html>
